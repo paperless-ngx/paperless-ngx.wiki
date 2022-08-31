@@ -28,9 +28,9 @@ Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/
 Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes | [Unkn0wnCat](https://github.com/Unkn0wnCat)
 HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | yes |   |   | yes |   | yes | [glassbox_sco](https://github.com/glassbox_sco)
 
-Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST.
+_Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST._
 
-Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point.
+_Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point._
 
 # Mobile phone software
 
