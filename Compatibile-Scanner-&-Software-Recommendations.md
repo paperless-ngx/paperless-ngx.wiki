@@ -32,7 +32,7 @@ _Scanners with API Integration allow to push scanned documents directly to Paper
 
 _Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point._
 
-# Mobile phone software
+## Mobile phone software
 
 You can use your phone to “scan” documents. The regular camera app will work, but may have too low contrast for OCR to work well. Apps specifically for scanning are recommended.
 
