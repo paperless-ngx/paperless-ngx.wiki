@@ -28,6 +28,7 @@ Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/f
 Fujitsu | [ix500](http://www.fujitsu.com/us/products/computing/peripheral/scanners/scansnap/ix500/) | yes |   |   | yes |   |   | [eonist](https://github.com/eonist)
 Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) | yes |   |   | yes |   |   | [jonaswinkler](https://github.com/jonaswinkler)
 HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | yes |   |   | yes |   | yes | [glassbox_sco](https://github.com/glassbox_sco)
+Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | yes |   |   | yes | yes  |   | [tooomm](https://github.com/tooomm)
 
 [1]: _Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST, see [API Scanning Setup](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#api-scanning-setup)._
 
@@ -37,12 +38,12 @@ HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-las
 
 You can use your phone to “scan” documents. The regular camera app will work, but may have too low contrast for OCR to work well. Apps specifically for scanning are recommended.
 
-Name | OS | FTP | NFS | SMB | Email | WebDAV | Recommended By
+Name | OS | FTP | NFS | SMB | SMTP | WebDAV | Recommended By
 -- | -- | -- | -- | -- | -- | -- | --
-[Genius Scan](https://www.thegrizzlylabs.com/genius-scan) | [Android](https://play.google.com/store/apps/details?id=com.thegrizzlylabs.geniusscan.free), [iOS](https://apps.apple.com/us/app/genius-scan-pdf-scanner/id377672876) | yes | no | yes | yes | yes | [hannahswain](https://github.com/hannahswain)
-[Microsoft Lens](https://support.microsoft.com/en-us/office/microsoft-lens-for-ios-fbdca5f4-1b1b-4391-a931-dc1c2582397b) | [Android](https://play.google.com/store/apps/details?id=com.microsoft.office.officelens), [iOS](https://apps.apple.com/de/app/microsoft-lens-pdf-scanner/id975925059) | ? | ? | ? | ? | ? | [jonaswinkler](https://github.com/jonaswinkler)
-[OpenScan](https://github.com/Ethereal-Developers-Inc/OpenScan) | [Android](https://play.google.com/store/apps/details?id=com.ethereal.openscan) | no | no | no | no | no | [benjaminfrank](https://github.com/benjaminfrank)
-[QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/us/app/quickscan-scanner-text-ocr/id1513790291) | no | no | no | no | yes | [holzhannes](https://github.com/holzhannes)
+[Genius Scan](https://www.thegrizzlylabs.com/genius-scan) | [Android](https://play.google.com/store/apps/details?id=com.thegrizzlylabs.geniusscan.free), [iOS](https://apps.apple.com/us/app/genius-scan-pdf-scanner/id377672876) | yes |   | yes | yes | yes | [hannahswain](https://github.com/hannahswain)
+[Microsoft Lens](https://support.microsoft.com/en-us/office/microsoft-lens-for-ios-fbdca5f4-1b1b-4391-a931-dc1c2582397b) | [Android](https://play.google.com/store/apps/details?id=com.microsoft.office.officelens), [iOS](https://apps.apple.com/de/app/microsoft-lens-pdf-scanner/id975925059) |   |   |   |   |   | [jonaswinkler](https://github.com/jonaswinkler)
+[OpenScan](https://github.com/Ethereal-Developers-Inc/OpenScan) | [Android](https://play.google.com/store/apps/details?id=com.ethereal.openscan) |   |   |   |   |   | [benjaminfrank](https://github.com/benjaminfrank)
+[QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/us/app/quickscan-scanner-text-ocr/id1513790291) |   |   |   |   | yes | [holzhannes](https://github.com/holzhannes)
 
 On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://paperless-ngx.readthedocs.io/en/latest/usage_overview.html#usage-mobile-upload) to “Share” the documents produced by these scanner apps with Paperless.  
 On **iOS**, you can share the scanned documents via iOS Sharing to e.g. mail, WebDav or FTP apps to make them available in Paperless. Apple's Files app support connecting to network shares as well.
