@@ -10,7 +10,7 @@ Brother | [ADS-1100W](https://support.brother.com/g/b/downloadtop.aspx?c=fr&lang
 Brother | [ADS-1500W](https://www.brother.ca/en/p/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
 Brother | [ADS-1600W](https://www.brother-usa.com/products/ads1600w) | yes |   |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [ADS-1700W](https://www.brother-usa.com/products/ads1700w) | yes | yes |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
-Brother | [ADS-2600We](https://www.brother-usa.com/products/ads2600we) | yes | yes |   | yes | yes |   | [nodecentral](https://github.com/nodecentral)
+Brother | [ADS-2600We](https://support.brother.com/g/b/faqlist.aspx?c=gb&lang=en&prod=ads2600we_eu_as_cn&ftype3=1993) | yes | yes |   | yes | yes |   | [nodecentral](https://github.com/nodecentral)
 Brother | [ADS-2800W](https://www.brother-usa.com/products/ads2800w) | yes | yes |   | yes | yes |   | [philpagel](https://github.com/philpagel)
 Brother | [ADS-4300N](https://www.brother-usa.com/products/ads4300n) | yes | yes |   | yes | yes |   | [derlucas](https://github.com/derlucas)
 Brother | [ADS-4700W](https://www.brother-usa.com/products/ads4700w) | yes | yes |   | yes | yes |   | [ocelotsloth](https://github.com/ocelotsloth)
