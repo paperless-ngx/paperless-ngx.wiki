@@ -1,0 +1,1 @@
+This wiki page is a repository of example [post-consume scripts](https://paperless-ngx.readthedocs.io/en/latest/advanced_usage.html#post-consumption-script) contributed by the community. As always, you should exercise caution when using a script and make sure you understand the code before using a script from the internet.
