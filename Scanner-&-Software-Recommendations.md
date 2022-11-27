@@ -26,6 +26,7 @@ Canon | [MF633C/635C](https://www.canon.de/business-printers-and-faxes/i-sensys-
 Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes | [Unkn0wnCat](https://github.com/Unkn0wnCat)
 Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes |   |   | yes | yes |   | [fignew](https://github.com/fignew)
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
+Epson | [WF-4830](https://www.epson.co.uk/en_GB/support/sc/epson-workforce-pro-wf-4830dtwf/s/s1831) | yes |   |   | yes |   |   | [Tomlawesome](https://github.com/tomlawesome)
 Fujitsu | [ix500](http://www.fujitsu.com/us/products/computing/peripheral/scanners/scansnap/ix500/) | yes |   |   | yes |   |   | [eonist](https://github.com/eonist)
 Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) | yes |   |   | yes |   |   | [jonaswinkler](https://github.com/jonaswinkler)
 HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | yes |   |   | yes |   | yes | [glassbox_sco](https://github.com/glassbox_sco)
