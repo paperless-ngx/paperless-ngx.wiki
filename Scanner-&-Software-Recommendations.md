@@ -18,7 +18,7 @@ Brother | [MFC-J5910DW](https://www.brother.co.uk/printers/inkjet-printers/mfcj5
 Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   |   |   |   | [ayounggun](https://github.com/ayounggun)
 Brother | [MFC-L2750DW](https://www.brother.de/drucker/laserdrucker/mfc-l2750dw) | yes |   |   | yes | yes |   | [muued](https://github.com/muued)
 Brother | [MFC-L5850DW](https://www.brother-usa.com/products/mfcl5850dw) | yes |   |   |   | yes |   | [holzhannes](https://github.com/holzhannes)
-Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | yes |   |   |   |   |   | [huettenwirt](https://github.com/huettenwirt)
+Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | yes |   |   |   | yes |   | [huettenwirt](https://github.com/huettenwirt)
 Brother | [MFC-8950DW](https://www.brother-usa.com/products/mfc8950dw) | yes |   |   | yes | yes |   | [philpagel](https://github.com/philpagel)
 Brother | [MFC-9140CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [Obidose](https://github.com/obidose)
 Brother | [MFC-9142CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [REOLDEV](https://github.com/REOLDEV)
