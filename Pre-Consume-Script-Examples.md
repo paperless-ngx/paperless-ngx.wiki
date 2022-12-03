@@ -1,4 +1,4 @@
-This wiki page is a repository of example [pre-consume scripts](https://paperless-ngx.readthedocs.io/en/latest/advanced_usage.html#pre-consumption-script) contributed by the community.  As always, you should exercise caution when using a script and make sure you understand the code before using a script from the internet.
+This wiki page is a repository of example [pre-consume scripts](hhttps://docs.paperless-ngx.com/advanced_usage/#pre-consumption-script) contributed by the community.  As always, you should exercise caution when using a script and make sure you understand the code before using a script from the internet.
 
 
 ## Removing Blank Pages
