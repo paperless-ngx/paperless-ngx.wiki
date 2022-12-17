@@ -48,7 +48,7 @@ Name | OS | FTP | NFS | SMB | SMTP | WebDAV | Recommended By
 [OpenScan](https://github.com/Ethereal-Developers-Inc/OpenScan) | [Android](https://play.google.com/store/apps/details?id=com.ethereal.openscan) |   |   |   |   |   | [benjaminfrank](https://github.com/benjaminfrank)
 [QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/us/app/quickscan-scanner-text-ocr/id1513790291) |   |   |   |   | yes | [holzhannes](https://github.com/holzhannes)
 
-On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://paperless-ngx.readthedocs.io/en/latest/usage_overview.html#usage-mobile-upload) to “Share” the documents produced by these scanner apps with Paperless.
+On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://docs.paperless-ngx.com/usage/#usage-mobile-upload) to “Share” the documents produced by these scanner apps with Paperless.
 
 On **iOS**, you can share the scanned documents via iOS Sharing to e.g. mail, WebDav or FTP apps to make them available in Paperless. Apple's Files app support connecting to network shares as well.
 There is also an **iOS Shortcut** that allows you to directly upload text, PDF and image documents available [here](https://www.icloud.com/shortcuts/d234abc0885040129d9d75fa45fe1154). Please note, the shortcut only works for documents downloaded to iCloud / the device, in other words not directly from a URL.
@@ -58,7 +58,7 @@ There is also an **iOS Shortcut** that allows you to directly upload text, PDF a
 
 # API Scanning Setup
 
-This sections contains information on how to set up scanners to post directly to [Paperless API](https://paperless-ngx.readthedocs.io/en/latest/api.html#api-file-uploads).
+This sections contains information on how to set up scanners to post directly to [Paperless API](https://docs.paperless-ngx.com/api/#api-file-uploads).
 
 ## Doxie Q2
 
