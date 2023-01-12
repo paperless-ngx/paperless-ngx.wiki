@@ -31,6 +31,7 @@ Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-E
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
 Epson | [WF-4830](https://www.epson.co.uk/en_GB/support/sc/epson-workforce-pro-wf-4830dtwf/s/s1831) | yes |   |   | yes |   |   | [Tomlawesome](https://github.com/tomlawesome)
 Fujitsu | [ix500](http://www.fujitsu.com/us/products/computing/peripheral/scanners/scansnap/ix500/) | yes |   |   | yes |   |   | [eonist](https://github.com/eonist)
+Fujitsu | [N1800](https://www.fujitsu.com/global/products/computing/peripheral/scanners/fi/discontinued/n1800/) | yes |   |   | yes | yes |   | [thiemo](https://github.com/thiemo)
 Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) | yes |   |   | yes |   |   | [jonaswinkler](https://github.com/jonaswinkler)
 HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | yes |   |   | yes |   | yes | [glassbox_sco](https://github.com/glassbox_sco)
 Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | yes |   |   | yes | yes  |   | [tooomm](https://github.com/tooomm)
