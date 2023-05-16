@@ -1,4 +1,4 @@
-Paperless has been around for a while now, and people have built tools that interact with it. If you're one of them, please reach out and we can add your project to the list. Current projects include:
+Paperless has been around for a while now, and people have built tools that interact with it. If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself. Current projects include:
 
 - **Mobile**
   - [Paperless App](https://github.com/bauerj/paperless_app): An Android/iOS application for Paperless-ngx.
