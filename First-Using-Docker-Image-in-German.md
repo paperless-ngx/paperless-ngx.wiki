@@ -10,22 +10,22 @@ Bis das System angepasst ist an eure Bedürnisse müsst ihr wie ich weitere Para
 
 Und folgende Parameter sind an zu passen:
 
-(Image)
+**(Image)**
 Name:paperlessngx/paperless-ngx:latest, Registrierung:Docker Hub
 Neustartrichtlinie: Sofern nicht gestoppt
 Automatisch entfernen: Deaktiviert
 
-(Befehle)
+**(Befehle)**
 Befehl: /usr/local/bin/paperless_cmd.sh
 Einstiegspunkt: /sbin/docker-entrypoint.sh
 Interaktive Prozesse (-i): Aktiviert
 TTY-Prozesse (-t): Aktiviert
 
-(Netzwerk)
+**(Netzwerk)**
 Netzwerkmodus: Bridge
 Virtueller Switch/Schnittstelle: Adapter 1+2 - Virtual Switch 3 (x.x.x.x) = euer Neztwerk
 
-(Umgebung)
+**(Umgebung)**
 Variable:
 Wert: GPG_KEY vorgegeben
 LANG de.DE_.UTF-8 Ändern auf Eure Systemsprache
@@ -44,7 +44,7 @@ PYTHON_SETUPTOOLS_VERSION
 PYTHON_VERSION
 3.9.16
 
-(LABELS) vorgegeben
+**(LABELS) vorgegeben**
 Schlüssel:
 Wert:
 org.opencontainers.image.authors
@@ -68,7 +68,7 @@ https://github.com/paperless-ngx/paperless-ngx
 org.opencontainers.image.version
 1.14.5
 
-(Speicher) Anpassen auf eure Bedürnisse
+**(Speicher) Anpassen auf eure Bedürnisse**
 Volume-/Host-Pfad
 Container-Pfad
 Berechtigungen
@@ -77,11 +77,11 @@ Berechtigungen
 /HostData/HostFreigabe/export	/usr/src/paperless/export Beschreibbar
 /HostData/HostFreigabe/data	/usr/src/paperless/data Beschreibbar
 
-(Laufzeit)
+**(Laufzeit)**
 Laufzeit: runc
 Privilegierter Modus: Deaktiviert
 
-(Ressourcen)
+**(Ressourcen)**
 CPU-Limit: Unbegrenzt
 Arbeitsspeicherlimit: Unbegrenzt
 Arbeitsspeicherreservierung: Unbegrenzt 
