@@ -56,11 +56,19 @@ labels:
 
  Create a new file named `paperless.conf` in the `/etc/fail2ban/filter.d/` directory.
 
- Add the following contents to the file:
+ If you're using Paperless v1.14.0 to v1.16.5 add the following contents to the file:
 
  ```
  [Definition]
  failregex = Login failed for user `.*` from (?:IP|private IP) `<HOST>\.`$
+ ignoreregex =
+ ```
+
+ If you're using Paperless v1.16.6 or newer add the following contents to the file:
+
+ ```
+ [Definition]
+ failregex = Login failed for user `.*` from (?:IP|private IP) `<HOST>`\.$
  ignoreregex =
  ```
 
