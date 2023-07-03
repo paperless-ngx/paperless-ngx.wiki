@@ -22,7 +22,7 @@ labels:
 `sudo systemctl reload crowdsec`
 
 # Fail2ban
-> Fail2ban is a powerful tool for securing your server by monitoring log files for suspicious activity and banning IP addresses that exhibit malicious behavior.
+> [Fail2ban](https://github.com/fail2ban/fail2ban) is a powerful tool for securing your server by monitoring log files for suspicious activity and banning IP addresses that exhibit malicious behavior.
 
  1. Create the Fail2ban Jail
 
