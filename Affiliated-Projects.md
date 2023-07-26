@@ -20,3 +20,7 @@ Paperless has been around for a while now, and people have built tools that inte
     for writing consumption hooks and includes a REST API client.
 - <kbd>Python</kbd> [tb1337/paperless-api](https://github.com/tb1337/paperless-api) is
     an asynchronous wrapper for the REST API.
+
+# Monitoring
+
+- [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter) is a [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
