@@ -8,7 +8,7 @@ Brand | Model | FTP | SFTP | NFS | SMB | SMTP | API<sub>[1]</sub> | Recommended 
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
 Brother | [ADS-1000W](https://www.brother.de/scanner/ads-1000w) | yes   |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile)
 Brother | [ADS-1100W](https://support.brother.com/g/b/downloadtop.aspx?c=fr&lang=fr&prod=ads1100w_eu_as_cn) | yes |   |   |   |   |   | [ytzelf](https://github.com/ytzelf)
-Brother | [ADS-1200W](https://www.brother.de/scanner/ads-1200) |   |   |   |   |   |  yes  | [christf](https://github.com/christf) linux, push-to-scan, api-upload via udev & script
+Brother | [ADS-1200W](https://www.brother.de/scanner/ads-1200) |   |   |   |   |   |  yes  | [christf](https://github.com/christf) linux, push-to-scan, api-upload via brscan-skey & script
 Brother | [ADS-1500W](https://www.brother.ca/en/p/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
 Brother | [ADS-1600W](https://www.brother-usa.com/products/ads1600w) | yes |   |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [ADS-1700W](https://www.brother-usa.com/products/ads1700w) | yes | yes |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
