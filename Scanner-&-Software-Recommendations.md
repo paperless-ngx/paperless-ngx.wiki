@@ -48,6 +48,7 @@ Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB244
 [2]: _Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point._
 
 [3]: _Older Canon MFPs like the MB5150 can only scan to SMBv1 shares. This is now no longer available or disabled by default in most modern OS and NAS systems. To still use these devices without compromising you main storage by enabling SMB v1 either use a smb proxy like [scan-to-smb1](https://github.com/jan-di/scan-to-smb1) or a dedicated smb v1 docker image like [maxify-smbv1](https://github.com/mhelff/maxify-smbv1)._
+
 [4]: The caveat is that support will not be provided at all (as it's unsupported feature by them), and it may disappear in a firmware update. HTTPS is also not implemented on the device despite what the UI may get you to believe. They have not plans on finishing the webhook feature according to Paul S aka CEO of Doxie & Co due to no demand to do so. CANNOT recommend as a result. - samip5/kryptonian
 
 ## Mobile phone software
