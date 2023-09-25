@@ -14,7 +14,7 @@ export LC_ALL=C
 #IN="$1"
 IN="$DOCUMENT_WORKING_PATH"
 
-PAGES=$(pdfinfo "$IN" | grep ^Pages: | tr -dc '0-9')
+PAGES=$(pdfinfo "$IN" | grep -a ^Pages: | tr -dc '0-9')
 THRESHOLD=0.002
 
 non_blank() {
