@@ -10,6 +10,7 @@ Paperless has been around for a while now, and people have built tools that inte
   - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
 - **Cross-Device**
   - [Paperparrot](https://apps.apple.com/us/app/paperparrot/id1663665267): <kbd>iOS/macOS</kbd> A native Swift/SwiftUI client. Works offline and supports network scanners.
+  - [Paperless Swift](https://apps.apple.com/de/app/swift-paperless/id6448698521): <kbd>iOS/iPadOS/macOS</kbd> A native Swift Paperless-ngx app.
 
 
 # API clients
