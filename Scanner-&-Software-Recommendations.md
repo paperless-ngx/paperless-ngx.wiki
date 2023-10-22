@@ -31,6 +31,7 @@ Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb53
 Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | yes<sub>[2] [3]</sub> | yes |   | [mhelff](https://github.com/mhelff)
 Canon | [MF633C/635C](https://www.canon.de/business-printers-and-faxes/i-sensys-mf630-series/specifications/) | yes |   |   | yes | yes |   | [Skram-de](https://github.com/Skram-de)
 Canon | [MF645Cx](https://store.canon.de/canon-i-sensys-mf645cx-4-in-1-farblaser-multifunktionssystem/3102C026/) | yes |   |   | yes | yes |   | [gruessung](https://github.com/gruessung)
+Canon | [MF754CDW](https://store.canon.de/canon-i-sensys-mf754cdw-farblaser-multifunktionssystem/5455C020/) |  |   |   | yes | |   | [lordleicester](https://github.com/lordleicester)
 Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes[4] | [Unkn0wnCat](https://github.com/Unkn0wnCat)
 Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes |   |   | yes | yes |   | [fignew](https://github.com/fignew)
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
