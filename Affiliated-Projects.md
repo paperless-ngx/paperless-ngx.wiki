@@ -15,13 +15,13 @@ Paperless has been around for a while now, and people have built tools that inte
 
 # API clients
 
-- <kbd>Dart</kbd> [astubenbord/paperless-mobile](https://github.com/astubenbord/paperless-mobile/)
+- [astubenbord/paperless-mobile](https://github.com/astubenbord/paperless-mobile/) <kbd>Dart</kbd> 
     uses its own API client.
-- <kbd>Go</kbd> [hansmi/paperhooks](https://github.com/hansmi/paperhooks/) is a toolkit
+- [hansmi/paperhooks](https://github.com/hansmi/paperhooks/) <kbd>Go</kbd> is a toolkit
     for writing consumption hooks and includes a REST API client.
-- <kbd>Python</kbd> [tb1337/paperless-api](https://github.com/tb1337/paperless-api) is
+- [tb1337/paperless-api](https://github.com/tb1337/paperless-api) <kbd>Python</kbd> is
     an asynchronous wrapper for the REST API.
 
 # Monitoring
 
-- [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter) is a [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
+- [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter) <kbd>Go</kbd> is a [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
