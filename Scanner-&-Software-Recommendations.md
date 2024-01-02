@@ -17,7 +17,6 @@ Brother | [ADS-2600We](https://support.brother.com/g/b/producttop.aspx?c=gb&lang
 Brother | [ADS-2800W](https://www.brother-usa.com/products/ads2800w) | yes | yes |   | yes | yes |   | [philpagel](https://github.com/philpagel)
 Brother | [ADS-4300N](https://www.brother-usa.com/products/ads4300n) | yes | yes |   | yes | yes |   | [derlucas](https://github.com/derlucas)
 Brother | [ADS-4700W](https://www.brother-usa.com/products/ads4700w) | yes | yes |   | yes | yes |   | [ocelotsloth](https://github.com/ocelotsloth)
-Brother | [ADS-4700W](https://www.brother-usa.com/products/ads4700w) | yes | yes |   | yes | yes |   | [ocelotsloth](https://github.com/ocelotsloth)
 Brother | [MFC-J5910DW](https://www.brother.co.uk/printers/inkjet-printers/mfcj5910dw) | yes |   |   |   |   |   | [bmsleight](https://github.com/bmsleight)
 Brother | [MFC-J6920DW](https://www.brother.ca/en/p/MFCJ6920DW) | yes |   |   | yes |   |   | sayael
 Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   |   |   |   | [ayounggun](https://github.com/ayounggun)
