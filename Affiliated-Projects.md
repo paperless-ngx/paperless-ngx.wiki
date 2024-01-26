@@ -22,7 +22,7 @@ Paperless has been around for a while now, and people have built tools that inte
     for writing consumption hooks and includes a REST API client.
 - [tb1337/paperless-api](https://github.com/tb1337/paperless-api) <kbd>Python</kbd> is
     an asynchronous wrapper for the REST API.
-- [boul2gom/paperless-rs](https://github.com/boul2gom/paperless-rs) <kbd>Rust<kbd> is
+- [boul2gom/paperless-rs](https://github.com/boul2gom/paperless-rs) <kbd>Rust</kbd> is
     an asynchronous Rust library for the Paperless-ngx document manager
 
 # Monitoring
