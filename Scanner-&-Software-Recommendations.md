@@ -34,6 +34,7 @@ Canon | [MF645Cx](https://store.canon.de/canon-i-sensys-mf645cx-4-in-1-farblaser
 Canon | [MF754CDW](https://store.canon.de/canon-i-sensys-mf754cdw-farblaser-multifunktionssystem/5455C020/) |  |   |   | yes | |   | [lordleicester](https://github.com/lordleicester)
 Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes[4] | [Unkn0wnCat](https://github.com/Unkn0wnCat)
 Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes |   |   | yes | yes |   | [fignew](https://github.com/fignew)
+Epson | [ES-C380W](https://epson.com/Support/Scanners/ES-Series/Epson-ES-C380W/s/SPT_B11B269201) | yes |   |   | yes | yes |   | [viktor-c](https://github.com/viktor-c)
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
 Epson | [WF-4830](https://www.epson.co.uk/en_GB/support/sc/epson-workforce-pro-wf-4830dtwf/s/s1831) | yes |   |   | yes |   |   | [Tomlawesome](https://github.com/tomlawesome)
 Epson | [WP-4595](https://www.epson.co.uk/en_GB/support/sc/epson-wp-4595dnf/s/s1064) | yes |   |   | yes | yes |   | [RunnerLexico](https://github.com/RunnerLexico)
