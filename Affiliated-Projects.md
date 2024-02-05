@@ -6,6 +6,7 @@ Paperless has been around for a while now, and people have built tools that inte
   - [Paperless App](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> <kbd>iOS</kbd> A mobile application for Paperless-ngx.
   - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> A modern, feature rich app for Paperless-ngx.
   - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
+  - [QuickScan](https://www.quickscanapp.com/): <kbd>iOS</kbd> <kbd>iPadOS</kbd> Document scanner app with Paperless-ngx API integration to upload scanned documents, supports password and token auth. Freemium with one time purchase to remove ads.
 - **Desktop**
   - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
 - **Cross-Device**
