@@ -6,6 +6,6 @@
 </picture>
 </p>
 
-Welcome to the paperless-ngx wiki!
+Welcome to the Paperless-ngx wiki! The wiki serves as a repository for user-generated information about using Paperless-ngx with other software, scanner options, related tools, etc.
 
-Full documentation for paperless-ngx is available at https://docs.paperless-ngx.com/
+The full documentation for Paperless-ngx is available at https://docs.paperless-ngx.com/
