@@ -1,4 +1,4 @@
-Noob Documentation in German for First Docker Image Using :+1: 
+# Noob Documentation in German for First Docker Image Using :+1: 
 
 Paperless-NGX besteht aus diversen Einzelserverkomponenten,
 damit man mit diesem Docker-Image die erste Einrichtung schafft, habe ich diese Kleine Anleitung erstellt.
@@ -10,43 +10,46 @@ Bis das System angepasst ist an eure Bedürnisse müsst ihr wie ich weitere Para
 
 Und folgende Parameter sind an zu passen:
 
-**(Image)**
+## Image
 Name:paperlessngx/paperless-ngx:latest, Registrierung:Docker Hub
 Neustartrichtlinie: Sofern nicht gestoppt
 Automatisch entfernen: Deaktiviert
 
-**(Befehle)**
+## Befehle
 Befehl: /usr/local/bin/paperless_cmd.sh
 Einstiegspunkt: /sbin/docker-entrypoint.sh
 Interaktive Prozesse (-i): Aktiviert
 TTY-Prozesse (-t): Aktiviert
 
-**(Netzwerk)**
+## Netzwerk
 Netzwerkmodus: Bridge
 Virtueller Switch/Schnittstelle: Adapter 1+2 - Virtual Switch 3 (x.x.x.x) = euer Neztwerk
 
-**(Umgebung)**
-Variable:
-Wert: GPG_KEY vorgegeben
-LANG de.DE_.UTF-8 Ändern auf Eure Systemsprache
-PAPERLESS_ADMIN_PASSWORD EuerAdminPW Ändern auf euren Wert
-PAPERLESS_ADMIN_USER admin
-PAPERLESS_OCR_LANGUAGE deu+eng
-PAPERLESS_REDIS redis://x.x.x.x:6379 Ändern auf euren Redis Server
-PAPERLESS_TIME_ZONE Europe/Berlin Ändern auf eure Zeitzone
-PATH /usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
-PYTHON_GET_PIP_SHA256 vorgegeben
-PYTHON_GET_PIP_URL https://github.com/pypa/get-pip/raw/0d8570dc44796f4369b652222cf176b3db6ac70e/public/get-pip.py
-PYTHON_PIP_VERSION
-22.0.4
-PYTHON_SETUPTOOLS_VERSION
-58.1.0
-PYTHON_VERSION
-3.9.16
+## Umgebung
 
-**(LABELS) vorgegeben**
-Schlüssel:
-Wert:
+|Variable|Wert||
+|---|---|---|
+|GPG_KEY|<value>|vorgegeben|
+|LANG|de.DE_.UTF-8|Ändern auf Eure Systemsprache|
+|PAPERLESS_ADMIN_PASSWORD|EuerAdminPW|Ändern auf euren Wert|
+|PAPERLESS_ADMIN_USER|admin|Ändern auf euren Wert|
+|PAPERLESS_OCR_LANGUAGE|deu+eng|OCR Sprache anpassen|
+|PAPERLESS_REDIS|redis://x.x.x.x:6379|Ändern auf euren Redis Server|
+|PAPERLESS_TIME_ZONE|Europe/Berlin|Ändern auf eure Zeitzone|
+|PATH|/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin||
+|PYTHON_GET_PIP_SHA256|<Value>|vorgegeben|
+|PYTHON_GET_PIP_URL|https://github.com/pypa/get-pip/raw/0d8570dc44796f4369b652222cf176b3db6ac70e/public/get-pip.py||
+|PYTHON_PIP_VERSION|22.0.4|Muss i.d.r. nicht gesetzt werden|
+|PYTHON_SETUPTOOLS_VERSION|58.1.0|Muss i.d.r. nicht gesetzt werden|
+|PYTHON_VERSION|3.9.16|Muss i.d.r. nicht gesetzt werden|
+
+## LABELS
+
+|||
+|---|---|
+|||
+|||
+|||
 org.opencontainers.image.authors
 paperless-ngx team <hello@paperless-ngx.com>
 org.opencontainers.image.created
@@ -67,8 +70,12 @@ org.opencontainers.image.url
 https://github.com/paperless-ngx/paperless-ngx
 org.opencontainers.image.version
 1.14.5
+```
 
-**(Speicher) Anpassen auf eure Bedürnisse**
+## Speicher
+
+An euer System anpassen
+
 Volume-/Host-Pfad
 Container-Pfad
 Berechtigungen
