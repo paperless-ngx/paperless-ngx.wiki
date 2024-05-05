@@ -1,0 +1,1 @@
+See https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects
