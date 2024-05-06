@@ -36,7 +36,7 @@ If you're one of them, please reach out and we can add your project to the list 
 
 # Hosting providers
 
-_As noted above, the Paperless-ngx team does not verify or endorse any of the products listed here._
+_As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here._
 
 - [Cloudron](https://www.cloudron.io/store/com.paperlessng.cloudronapp.html)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
