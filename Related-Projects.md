@@ -39,5 +39,6 @@ If you're one of them, please reach out and we can add your project to the list 
 _As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here._
 
 - [Cloudron](https://www.cloudron.io/store/com.paperlessng.cloudronapp.html)
+- [DigitizerSpace](https://www.digitizerspace.com/solutions/paperless)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
 - [Paperless-home](https://paperless-home.com)
