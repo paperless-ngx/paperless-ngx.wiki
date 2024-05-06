@@ -36,4 +36,5 @@ If you're one of them, please reach out and we can add your project to the list 
 
 # Hosting provider
 
-- [Paperless-home](https://paperless-home.com) is a hosting provider for Paperless-ngx.
+- [Elestio](https://elest.io/open-source/paperless-ngx)
+- [Paperless-home](https://paperless-home.com)
