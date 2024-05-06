@@ -33,3 +33,7 @@ If you're one of them, please reach out and we can add your project to the list 
 # Monitoring
 
 - [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter) <kbd>Go</kbd> is a [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
+
+# Hosting provider
+
+- [Paperless-home](https://paperless-home.com) is a hosting provider for Paperless-ngx.
