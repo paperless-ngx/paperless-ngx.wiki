@@ -36,5 +36,6 @@ If you're one of them, please reach out and we can add your project to the list 
 
 # Hosting provider
 
+- [Cloudron](https://www.cloudron.io/store/com.paperlessng.cloudronapp.html)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
 - [Paperless-home](https://paperless-home.com)
