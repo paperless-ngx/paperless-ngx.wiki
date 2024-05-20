@@ -1,14 +1,14 @@
 # Noob Documentation in German for First Docker Image Using :+1: 
 
 Paperless-NGX besteht aus diversen Einzelserverkomponenten,
-damit man mit diesem Docker-Image die erste Einrichtung schafft, habe ich diese Kleine Anleitung erstellt.
+damit man mit diesem Docker-Image die erste Einrichtung schafft, habe ich diese kleine Anleitung erstellt.
 
-Ihr Benötigt erst ein aktuelles Image des Redis Images, im nächsten Schritt benötigt ihr das Image von:
+Ihr benötigt erst ein aktuelles Redis Image, im nächsten Schritt benötigt ihr das Image von:
 paperless-ngx/paperless-ngx
 
-Bis das System angepasst ist an eure Bedürnisse müsst ihr wie ich weitere Parameter Suchen.
+Bis das System angepasst ist an eure Bedürnisse müsst ihr wie ich weitere Parameter suchen.
 
-Und folgende Parameter sind an zu passen:
+Und folgende Parameter sind anzupassen:
 
 ## Image
 
