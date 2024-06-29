@@ -4,7 +4,7 @@ Paperless operates by watching a folder for new files so doesn’t care what sca
 
 ## Physical scanners
 
-Brand | Model | FTP | SFTP | NFS | SMB | SMTP | API<sub>[1]</sub> | Recommended By |
+Brand | Model | FTP | SFTP | NFS | SMB | SMTP | API<sub><sup>[[1]](#fnote1)</sup></sub> | Recommended By |
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
 Brother | [ADS-1000W](https://www.brother.de/scanner/ads-1000w) | yes   |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile)
 Brother | [ADS-1100W](https://support.brother.com/g/b/downloadtop.aspx?c=fr&lang=fr&prod=ads1100w_eu_as_cn) | yes |   |   |   |   |   | [ytzelf](https://github.com/ytzelf)
@@ -27,12 +27,12 @@ Brother | [MFC-8950DW](https://www.brother-usa.com/products/mfc8950dw) | yes | �
 Brother | [MFC-9140CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [Obidose](https://github.com/obidose)
 Brother | [MFC-9142CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [REOLDEV](https://github.com/REOLDEV)
 Brother | [DCP-L3510CDW](https://www.brother.co.uk/printers/laser-printers/dcp-l3510cdw) | yes |   |   | yes | yes |   | [puralpha](https://github.com/puralpha)
-Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb5350/specification.html) |   |   |   | yes<sub>[2]</sub> | yes |   | [eingemaischt](https://github.com/eingemaischt)
-Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | yes<sub>[2] [3]</sub> | yes |   | [mhelff](https://github.com/mhelff)
+Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb5350/specification.html) |   |   |   | yes<sub>[[2]](#fnote2)</sub> | yes |   | [eingemaischt](https://github.com/eingemaischt)
+Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | yes<sub>[[2]](#fnote2) [[3]](#fnote3)</sub> | yes |   | [mhelff](https://github.com/mhelff)
 Canon | [MF633C/635C](https://www.canon.de/business-printers-and-faxes/i-sensys-mf630-series/specifications/) | yes |   |   | yes | yes |   | [Skram-de](https://github.com/Skram-de)
 Canon | [MF645Cx](https://store.canon.de/canon-i-sensys-mf645cx-4-in-1-farblaser-multifunktionssystem/3102C026/) | yes |   |   | yes | yes |   | [gruessung](https://github.com/gruessung)
 Canon | [MF754CDW](https://store.canon.de/canon-i-sensys-mf754cdw-farblaser-multifunktionssystem/5455C020/) |  |   |   | yes | |   | [lordleicester](https://github.com/lordleicester)
-Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes[4] | [Unkn0wnCat](https://github.com/Unkn0wnCat)
+Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes<sup>[[4]](#fnote4)</sup> | [Unkn0wnCat](https://github.com/Unkn0wnCat)
 Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes |   |   | yes | yes |   | [fignew](https://github.com/fignew)
 Epson | [ES-C380W](https://epson.com/Support/Scanners/ES-Series/Epson-ES-C380W/s/SPT_B11B269201) | yes |   |   | yes | yes |   | [viktor-c](https://github.com/viktor-c)
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
@@ -46,18 +46,17 @@ Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB244
 | Kyocera | [ECOSYS m6526cdn](https://www.kyoceradocumentsolutions.de/de/support/downloads.name-L2RlL2RlL21mcC9FQ09TWVNNNjUyNkNETg==.html) | yes | | | yes | yes | | [randrej](https://github.com/randrej) |
 | PFU Limited /Fujitsu/Ricoh | [ScanSnap iX1600](https://www.pfu-us.ricoh.com/scanners/scansnap/iX1600) | no  | no   | no  | yes <sup>[[5]](#fnote5)</sup> | sort of <sup>[[6]](#fnote6)</sup>  | no                | [jerodg](https://github.com/jerodg) |
 
-[1]: _Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST, see [API Scanning Setup](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#api-scanning-setup)._
+[<a name="fnote1">1</a>]: _Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST, see [API Scanning Setup](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#api-scanning-setup)._
 
-[2]: _Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point._
+[<a name="fnote2">2</a>]: _Canon Multi Function Printers show strange behavior over SMB. They close and reopen the file after every page. It’s recommended to tune the polling and inotify configuration values for your scanner. The scanner timeout is 3 minutes, so 180 is a good starting point._
 
-[3]: _Older Canon MFPs like the MB5150 can only scan to SMBv1 shares. This is now no longer available or disabled by default in most modern OS and NAS systems. To still use these devices without compromising you main storage by enabling SMB v1 either use a smb proxy like [scan-to-smb1](https://github.com/jan-di/scan-to-smb1) or a dedicated smb v1 docker image like [maxify-smbv1](https://github.com/mhelff/maxify-smbv1)._
+[<a name="fnote3">3</a>]: _Older Canon MFPs like the MB5150 can only scan to SMBv1 shares. This is now no longer available or disabled by default in most modern OS and NAS systems. To still use these devices without compromising you main storage by enabling SMB v1 either use a smb proxy like [scan-to-smb1](https://github.com/jan-di/scan-to-smb1) or a dedicated smb v1 docker image like [maxify-smbv1](https://github.com/mhelff/maxify-smbv1)._
 
-[4]: The caveat is that support will not be provided at all (as it's unsupported feature by them), and it may disappear in a firmware update. HTTPS is also not implemented on the device despite what the UI may get you to believe. They have not plans on finishing the webhook feature according to Paul S aka CEO of Doxie & Co due to no demand to do so. CANNOT recommend as a result. - samip5/kryptonian
+[<a name="fnote4">4</a>]: _Doxie Q2: The caveat is that support will not be provided at all (as it's unsupported feature by them), and it may disappear in a firmware update. HTTPS is also not implemented on the device despite what the UI may get you to believe. They have not plans on finishing the webhook feature according to Paul S aka CEO of Doxie & Co due to no demand to do so. CANNOT recommend as a result. - samip5/kryptonian_
 
-[<a name="fnote5">5</a>]: Requires Firmware ```0P00``` and ScanSnap Home ```v2.12.0``` or newer (25July2023). [Network Requirements](https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_networkfolder.html)
+[<a name="fnote5">5</a>]: _Requires Firmware ```0P00``` and ScanSnap Home ```v2.12.0``` or newer (25July2023). [Network Requirements](https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_networkfolder.html)_
 
-
-[<a name="fnote6">6</a>]: Can prepare an email for use with a desktop email application or requires signing up for a free ScanSnap cloud account and is limited to 300 emails/month; not explicitely SMTP or IMAP compatable.
+[<a name="fnote6">6</a>]: _Can prepare an email for use with a desktop email application or requires signing up for a free ScanSnap cloud account and is limited to 300 emails/month; not explicitely SMTP or IMAP compatable._
 
 
 ## Mobile phone software
