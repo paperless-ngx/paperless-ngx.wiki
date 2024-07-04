@@ -17,7 +17,7 @@ If you're one of them, please reach out and we can add your project to the list 
 - **Cross-Device**
   - [Paperparrot](https://apps.apple.com/us/app/paperparrot/id1663665267): <kbd>iOS/macOS</kbd> A native Swift/SwiftUI client. Works offline and supports network scanners.
   - [Paperless Swift](https://apps.apple.com/de/app/swift-paperless/id6448698521): <kbd>iOS/iPadOS</kbd> A native Swift Paperless-ngx app.
-  - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056?pt=118988044&ct=ghd&mt=8): <kbd>iOS/iPadOS/macOS</kbd> Yet another native iOS app for paperless-ngx (supporting forward-auth like Authelia or Authentik).
+  - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>iOS/iPadOS/macOS</kbd> Yet another native iOS app for paperless-ngx (supporting forward-auth like Authelia or Authentik).
 
 
 # API clients
