@@ -18,6 +18,7 @@ Brother | [ADS-2800W](https://www.brother-usa.com/products/ads2800w) | yes | yes
 Brother | [ADS-4300N](https://www.brother-usa.com/products/ads4300n) | yes | yes |   | yes | yes |   | [derlucas](https://github.com/derlucas)
 Brother | [ADS-4700W](https://www.brother-usa.com/products/ads4700w) | yes | yes |   | yes | yes |   | [ocelotsloth](https://github.com/ocelotsloth)
 Brother | [MFC-J5330DW](https://www.brother-usa.com/products/mfcj5330dw) | yes | yes |   | yes | yes  |   | [fanuch](https://github.com/fanuch)
+Brother | [MFC-J5740DW](https://www.brother.de/drucker/tintenstrahldrucker/mfc-j5740dw) | yes | yes | | yes | yes | | foosinn |
 Brother | [MFC-J5910DW](https://www.brother.co.uk/printers/inkjet-printers/mfcj5910dw) | yes |   |   |   |   |   | [bmsleight](https://github.com/bmsleight)
 Brother | [MFC-J6920DW](https://www.brother.ca/en/p/MFCJ6920DW) | yes |   |   | yes |   |   | sayael
 Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   |   |   |   | [ayounggun](https://github.com/ayounggun)
