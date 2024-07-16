@@ -80,3 +80,24 @@ if __name__ == "__main__":
         )
         resp.raise_for_status()
 ```
+
+
+## Send new document message via ntfy + Paperparrot
+
+```python
+#!/usr/bin/env python3
+
+import os, requests, json
+
+DOCUMENT_ID = os.getenv('DOCUMENT_ID')
+USER = os.getenv('DOCUMENT_OWNER')
+
+PAPERPARROT_URL = f"paperparrot://documents/{DOCUMENT_ID}"
+NTFY_URL = "https://ntfy.example.com/"
+
+requests.post(NTFY_URL, data=json.dumps({
+    "topic": USER,
+    "message": f"Hi, {USER}, a Document has been added",
+    "actions": [{"action": "view", "label": "Open", "url": PAPERPARROT_URL}]
+}), headers={"Click": PAPERPARROT_URL})
+```
