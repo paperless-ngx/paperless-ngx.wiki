@@ -63,7 +63,7 @@ Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB244
 
 [<a name="fnote7">7</a>]: _On-device OCR **cannot** be disabled when scanning to this location. In the default paperless-ngx configuration, paperless will skip its own (often superior) OCR if a document already has text. paperless-ngx can be configured to redo OCR for all documents, but this would also perform OCR on purely digital PDFs._
 
-[<a name="fnote8">8</a>]: _On-device OCR **can** be disabled when scanning to this location (or the scanner is otherwise incapable of OCR).  See <a name="fnote7">footnote 7</a> for why this feature may be useful._
+[<a name="fnote8">8</a>]: _On-device OCR **can** be disabled when scanning to this location (or the scanner is otherwise incapable of OCR).  See [footnote 7](#fnote7) for why this feature may be useful._
 
 
 
