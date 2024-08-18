@@ -23,6 +23,7 @@ Brother | [MFC-J5910DW](https://www.brother.co.uk/printers/inkjet-printers/mfcj5
 Brother | [MFC-J6920DW](https://www.brother.ca/en/p/MFCJ6920DW) | yes |   |   | yes |   |   | sayael
 Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   |   |   |   | [ayounggun](https://github.com/ayounggun)
 Brother | [MFC-L2750DW](https://www.brother.de/drucker/laserdrucker/mfc-l2750dw) | yes<sub>[[7]](#fnote7)</sub> |   |   | yes<sub>[[7]](#fnote7)</sub> | yes |   | [muued](https://github.com/muued)
+Brother | [MFC-L2860DW](https://store.brother.co.uk/catalogs/brotheruk/devices/laser/mfc/mfcl2860dw) | yes<sub>[[8]](#fnote8)</sub> |   |   |  | yes<sub>[[8]](#fnote8)</sub> |   | [m-ober](https://github.com/m-ober)
 Brother | [MFC-L5850DW](https://www.brother-usa.com/products/mfcl5850dw) | yes |   |   |   | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [MFC-L8690CDW](https://www.brother.de/support/mfc-l8690cdw)| yes |   |   | yes |   |   | [toertsche](https://github.com/toertsche)
 Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | yes |   |   |   | yes |   | [huettenwirt](https://github.com/huettenwirt)
