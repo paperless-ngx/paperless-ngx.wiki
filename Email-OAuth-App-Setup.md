@@ -1,4 +1,4 @@
-### ⚠️ _Note: these instructions are user-maintained_
+> ⚠️ _Note: these instructions are user-maintained_
 
 In both cases you will need to specify your Paperless-ngx installation's Redirect URI as e.g. 'https://paperless.example.com/api/oauth/callback/'
 
