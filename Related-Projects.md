@@ -7,10 +7,10 @@ _Please note that the current Paperless-ngx team does not explicitly endorse, su
 If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself. Current projects include:
 
 - **Mobile**
-  - [Paperless App](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> A mobile application for Paperless-ngx.
   - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> A modern, feature rich app for Paperless-ngx.
   - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
   - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS</kbd> A native iOS mobile app for Paperless-ngx written in Swift.
+  - ~~[Paperless App](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> A mobile application for Paperless-ngx.~~ No longer maintained.
   - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> Free, feature-rich app, that supports scanning directly into Paperless
   - see also the Wiki page about [recommended scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software)
 - **Desktop**
