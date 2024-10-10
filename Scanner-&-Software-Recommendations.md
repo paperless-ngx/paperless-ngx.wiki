@@ -6,7 +6,7 @@ Paperless operates by watching a folder for new files so doesn’t care what sca
 
 Brand | Model | FTP | SFTP | NFS | SMB | SMTP | API<sub><sup>[[1]](#fnote1)</sup></sub> | Recommended By |
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
-Brother | [ADS-1000W](https://www.brother.de/scanner/ads-1000w) | yes<sub>[[7]](#fnote7)</sub>   |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile)
+Brother | [ADS-1000W](https://www.brother.de/scanner/ads-1000w) | yes  |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile)
 Brother | [ADS-1100W](https://support.brother.com/g/b/downloadtop.aspx?c=fr&lang=fr&prod=ads1100w_eu_as_cn) | yes |   |   |   |   |   | [ytzelf](https://github.com/ytzelf)
 Brother | [ADS-1200W](https://www.brother.de/scanner/ads-1200) |  yes |  yes | yes  |  yes | yes  |  yes  | [christf](https://github.com/christf) linux, push-to-scan, FTP/SFTP/NFS/SMB/SMTP/api-upload via brscan-skey & script, see https://github.com/paperless-ngx/paperless-ngx/discussions/3946
 Brother | [ADS-1500W](https://www.brother.ca/en/p/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
@@ -22,8 +22,8 @@ Brother | [MFC-J5740DW](https://www.brother.de/drucker/tintenstrahldrucker/mfc-j
 Brother | [MFC-J5910DW](https://www.brother.co.uk/printers/inkjet-printers/mfcj5910dw) | yes |   |   |   |   |   | [bmsleight](https://github.com/bmsleight)
 Brother | [MFC-J6920DW](https://www.brother.ca/en/p/MFCJ6920DW) | yes |   |   | yes |   |   | sayael
 Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   |   |   |   | [ayounggun](https://github.com/ayounggun)
-Brother | [MFC-L2750DW](https://www.brother.de/drucker/laserdrucker/mfc-l2750dw) | yes<sub>[[7]](#fnote7)</sub> |   |   | yes<sub>[[7]](#fnote7)</sub> | yes |   | [muued](https://github.com/muued)
-Brother | [MFC-L2860DW](https://store.brother.co.uk/catalogs/brotheruk/devices/laser/mfc/mfcl2860dw) | yes<sub>[[8]](#fnote8)</sub> |   |   |  | yes<sub>[[8]](#fnote8)</sub> |   | [m-ober](https://github.com/m-ober)
+Brother | [MFC-L2750DW](https://www.brother.de/drucker/laserdrucker/mfc-l2750dw) | yes |   |   | yes | yes |   | [muued](https://github.com/muued)
+Brother | [MFC-L2860DW](https://store.brother.co.uk/catalogs/brotheruk/devices/laser/mfc/mfcl2860dw) | yes |   |   |  | yes |   | [m-ober](https://github.com/m-ober)
 Brother | [MFC-L5850DW](https://www.brother-usa.com/products/mfcl5850dw) | yes |   |   |   | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [MFC-L8690CDW](https://www.brother.de/support/mfc-l8690cdw)| yes |   |   | yes |   |   | [toertsche](https://github.com/toertsche)
 Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | yes |   |   |   | yes |   | [huettenwirt](https://github.com/huettenwirt)
@@ -37,7 +37,7 @@ Canon | [MF633C/635C](https://www.canon.de/business-printers-and-faxes/i-sensys-
 Canon | [MF645Cx](https://store.canon.de/canon-i-sensys-mf645cx-4-in-1-farblaser-multifunktionssystem/3102C026/) | yes |   |   | yes | yes |   | [gruessung](https://github.com/gruessung)
 Canon | [MF754CDW](https://store.canon.de/canon-i-sensys-mf754cdw-farblaser-multifunktionssystem/5455C020/) |  |   |   | yes | |   | [lordleicester](https://github.com/lordleicester)
 Doxie | [Q2](https://www.getdoxie.com/product/doxie-q/) |   |   |   |   |   | yes<sup>[[4]](#fnote4)</sup> | [Unkn0wnCat](https://github.com/Unkn0wnCat)
-Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes<sub>[[8]](#fnote8)</sub> |   |   | yes<sub>[[8]](#fnote8)</sub> | yes<sub>[[8]](#fnote8)</sub> |   | [fignew](https://github.com/fignew)
+Epson | [ES-580W](https://epson.com/Support/Scanners/ES-Series/Epson-WorkForce-ES-580W/s/SPT_B11B258201) | yes  |   |   | yes | yes |   | [fignew](https://github.com/fignew)
 Epson | [ES-C380W](https://epson.com/Support/Scanners/ES-Series/Epson-ES-C380W/s/SPT_B11B269201) | yes |   |   | yes | yes |   | [viktor-c](https://github.com/viktor-c)
 Epson | [WF-7710DWF](https://www.epson.de/en/products/printers/inkjet-printers/for-home/workforce-wf-7710dwf) | yes |   |   | yes |   |   | [Skylinar](https://github.com/Skylinar)
 Epson | [WF-4830](https://www.epson.co.uk/en_GB/support/sc/epson-workforce-pro-wf-4830dtwf/s/s1831) | yes |   |   | yes |   |   | [Tomlawesome](https://github.com/tomlawesome)
@@ -61,10 +61,6 @@ Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB244
 [<a name="fnote5">5</a>]: _Requires Firmware ```0P00``` and ScanSnap Home ```v2.12.0``` or newer (25July2023). [Network Requirements](https://www.pfu.ricoh.com/imaging/downloads/manual/ss_webhelp/en/help/webhelp/topic/ope_basic_networkfolder.html)_
 
 [<a name="fnote6">6</a>]: _Can prepare an email for use with a desktop email application or requires signing up for a free ScanSnap cloud account and is limited to 300 emails/month; not explicitely SMTP or IMAP compatable._
-
-[<a name="fnote7">7</a>]: _On-device OCR **cannot** be disabled when scanning to this location. In the default paperless-ngx configuration, paperless will skip its own (often superior) OCR if a document already has text. paperless-ngx can be configured to redo OCR for all documents, but this would also perform OCR on purely digital PDFs._
-
-[<a name="fnote8">8</a>]: _On-device OCR **can** be disabled when scanning to this location (or the scanner is otherwise incapable of OCR).  See [footnote 7](#fnote7) for why this feature may be useful._
 
 
 
