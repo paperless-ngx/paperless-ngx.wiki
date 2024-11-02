@@ -8,9 +8,9 @@
     - [Email OAuth Apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Email-OAuth-App-Setup)
 - Guides
     - [Using Docker Image (GER)](https://github.com/paperless-ngx/paperless-ngx/wiki/First-Using-Docker-Image-in-German)
-- Script Examples
-    - [Pre Consume](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
-    - [Post Consume](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
+- Examples
+    - [Pre Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
+    - [Post Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
 - [Troubleshooting](https://github.com/paperless-ngx/paperless-ngx/wiki/Platform%E2%80%90Specific-Troubleshooting)
 - Ideas
   - [Backend](https://github.com/paperless-ngx/paperless-ngx/wiki/Backend-Ideas-List)
