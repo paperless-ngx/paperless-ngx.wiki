@@ -1,3 +1,5 @@
+[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
+
 # Mobile & Desktop Apps
 
 Paperless has been around for a while now, and people have built tools that interact with it.
@@ -66,7 +68,7 @@ If you're one of them, please reach out and we can add your project to the list 
 - [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd>
     (Not only) Shell scripts around Paperless-ngx.
 
-# Hosting providers
+# Hosting Providers
 
 _As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here. List in alphabetical order_
 
