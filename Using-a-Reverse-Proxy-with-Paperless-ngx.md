@@ -1,3 +1,5 @@
+[Nginx](#nginx) | [Apache](#apache) | [Caddy](#caddy)
+
 If you want to expose paperless to the internet, you should hide it
 behind a reverse proxy with SSL enabled. The officially supported method is Nginx.
 
