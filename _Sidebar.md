@@ -1,0 +1,16 @@
+- [Home](https://github.com/paperless-ngx/paperless-ngx/wiki)
+- Lists
+    - [Related Projects](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects)
+    - [Scanner & Software](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations)
+- Setup Help
+    - [Reverse Proxies](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-a-Reverse-Proxy-with-Paperless-ngx)
+    - [Security Tools](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-Security-Tools-with-Paperless-ngx)
+    - [Email OAuth Apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Email-OAuth-App-Setup)
+- Guides
+    - [Using Docker Image (GER)](https://github.com/paperless-ngx/paperless-ngx/wiki/First-Using-Docker-Image-in-German)
+- Script Examples
+    - [Pre Consume](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
+    - [Post Consume](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
+- [Troubleshooting](https://github.com/paperless-ngx/paperless-ngx/wiki/Platform%E2%80%90Specific-Troubleshooting)
+- Ideas
+  - [Backend](https://github.com/paperless-ngx/paperless-ngx/wiki/Backend-Ideas-List)
