@@ -38,7 +38,7 @@ If you're one of them, please reach out and we can add your project to the list 
     macOS app that uses the paperless API to manage your document scans.
 </details>
 
-# API clients
+# API Clients
 
 - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile/): <kbd>Dart</kbd> 
     Uses its own API client.
@@ -60,6 +60,11 @@ If you're one of them, please reach out and we can add your project to the list 
 
 - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd>
     Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
+
+# Scripts
+
+- [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd>
+    (Not only) Shell scripts around Paperless-ngx.
 
 # Hosting providers
 
