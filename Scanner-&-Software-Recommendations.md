@@ -1,3 +1,5 @@
+[Hardware Scanner](#physical-scanners) | [Scan Apps](#mobile-phone-software) | [Scan to API](#api-scanning-setup)
+
 # Scanner recommendations
 
 Paperless operates by watching a folder for new files so doesn’t care what scanner you use, but sometimes finding a scanner that will write to an FTP, NFS, or SMB server can be difficult. This page is here to help you find one that works right for you based on recommendations from other Paperless users.
