@@ -64,6 +64,8 @@ If you're one of them, please reach out and we can add your project to the list 
 
 - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
     Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
+- [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [Icereed](https://github.com/icereed)<br>
+    A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
 
 # Scripts
 
