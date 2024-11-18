@@ -81,3 +81,4 @@ List in alphabetical order_
 - [DigitizerSpace](https://www.digitizerspace.com/solutions/paperless)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
 - [Paperless-home](https://paperless-home.com)
+- [Paperless-Hosting.de](https://paperless-hosting.de)
