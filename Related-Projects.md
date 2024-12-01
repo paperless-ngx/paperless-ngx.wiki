@@ -66,6 +66,8 @@ If you're one of them, please reach out and we can add your project to the list 
     Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
 - [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [Icereed](https://github.com/icereed)<br>
     A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
+- [paperless-ai](https://github.com/clusterzx/paperless-ai): <kbd>JavaScript/NodeJS</kbd> by [Clusterzx](https://github.com/clusterzx)<br>
+    An automated document analyzer for Paperless-ngx using OpenAI API to automatically analyze and tag your documents and add correspondents.
 
 # Scripts
 
