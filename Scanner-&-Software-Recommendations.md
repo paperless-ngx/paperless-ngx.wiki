@@ -18,6 +18,7 @@ Brother | [ADS-1800W](https://www.brother-usa.com/products/ads1800w) | yes | yes
 Brother | [ADS-2400N](https://www.brother-usa.com/products/ads2400n) | yes | yes |   | yes | yes |   | [oliboehm](https://github.com/oliboehm)
 Brother | [ADS-2600We](https://support.brother.com/g/b/producttop.aspx?c=gb&lang=en&prod=ads2600we_eu_as_cn) | yes | yes |   | yes | yes |   | [nodecentral](https://github.com/nodecentral)
 Brother | [ADS-2800W](https://www.brother-usa.com/products/ads2800w) | yes | yes |   | yes | yes |   | [philpagel](https://github.com/philpagel)
+Brother | [ADS-3300W](https://www.brother-usa.com/products/ads3300w) | yes | yes |   | yes | yes |   | [bcthebc](https://github.com/bcthebc)
 Brother | [ADS-4300N](https://www.brother-usa.com/products/ads4300n) | yes | yes |   | yes | yes |   | [derlucas](https://github.com/derlucas)
 Brother | [ADS-4700W](https://www.brother-usa.com/products/ads4700w) | yes | yes |   | yes | yes |   | [ocelotsloth](https://github.com/ocelotsloth)
 Brother | [MFC-J5330DW](https://www.brother-usa.com/products/mfcj5330dw) | yes | yes |   | yes | yes  |   | [fanuch](https://github.com/fanuch)
