@@ -28,7 +28,9 @@ See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-registe
 
 3. Set redirect URI.
 
-4. Navigate to the Authentication tab. Set "Implicit grant and hybrid flows" to allow both access and id tokens,
+4. Navigate to the Authentication tab. Set "Implicit grant and hybrid flows" to allow both access and id tokens.
+
+![Access tokens and ID tokens selected](https://i.imgur.com/hiSx4yO.png)
 
 5. Navigate to the Certificates & Secrets tab and add a new secret and note this **value** (not ID).
 
