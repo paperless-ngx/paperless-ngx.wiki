@@ -68,6 +68,8 @@ If you're one of them, please reach out and we can add your project to the list 
     A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
 - [paperless-ai](https://github.com/clusterzx/paperless-ai): <kbd>JavaScript/NodeJS</kbd> by [Clusterzx](https://github.com/clusterzx)<br>
     An automated document analyzer for Paperless-ngx using OpenAI API to automatically analyze and tag your documents and add correspondents.
+- [paperless-mcp](https://github.com/nloui/paperless-mcp): <kbd>JavaScript/NodeJS</kbd> by [nloui](https://github.com/nloui)<br>
+   Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
 
 # Scripts
 
