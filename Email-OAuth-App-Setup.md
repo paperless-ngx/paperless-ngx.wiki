@@ -33,3 +33,5 @@ See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-registe
 5. Navigate to the Certificates & Secrets tab and add a new secret and note this **value** (not ID).
 
 8. Finally, on the "Overview" tab obtain the "Application (client) ID"
+
+When using Outlook, you may need to change the character set in Paperless-ngx to `US-ASCII` in order to process emails.
