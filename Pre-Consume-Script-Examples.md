@@ -3,8 +3,11 @@ This wiki page is a repository of example [pre-consume scripts](https://docs.pap
 
 ## Removing Blank Pages
 
-- :warning: **This script modifies the original file**
-- Original source: https://github.com/paperless-ngx/paperless-ngx/discussions/668#discussioncomment-3936343 with slight update (suppress warnings for Apple PDFs)
+> [!WARNING]
+> **This script modifies the original file!**
+
+> [!NOTE]  
+> Original source: https://github.com/paperless-ngx/paperless-ngx/discussions/668#discussioncomment-3936343 with slight update (suppress warnings for Apple PDFs)
 
 ```bash
 #!/bin/bash
