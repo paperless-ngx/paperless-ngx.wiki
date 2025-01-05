@@ -1,4 +1,5 @@
-> ⚠️ _Note: these instructions are user-maintained_
+> [!NOTE]  
+> These instructions are user-maintained
 
 See the [Paperless-ngx documentation](https://docs.paperless-ngx.com/usage/#oauth-email-setup) about setting up OAuth. In both cases you will need to specify your Paperless-ngx installation's Redirect URI as e.g. `https://paperless.example.com/api/oauth/callback/`.
 
