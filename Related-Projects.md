@@ -1,4 +1,4 @@
-[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
+[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-Ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
 
 # Mobile & Desktop Apps
 
@@ -61,7 +61,7 @@ If you're one of them, please reach out and we can add your project to the list 
 - [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter): <kbd>Go</kbd> by [Michael Hanselmann](https://github.com/hansmi)<br>
     A [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
 
-# Add-ons
+# Add-Ons
 
 - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
     Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
