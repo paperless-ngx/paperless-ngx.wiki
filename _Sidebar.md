@@ -11,6 +11,6 @@
 - Examples
     - [Pre Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
     - [Post Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
-- [Troubleshooting](https://github.com/paperless-ngx/paperless-ngx/wiki/Platform%E2%80%90Specific-Troubleshooting)
+- [Platform-Specific Troubleshooting](https://github.com/paperless-ngx/paperless-ngx/wiki/Platform%E2%80%90Specific-Troubleshooting)
 - Ideas
   - [Backend](https://github.com/paperless-ngx/paperless-ngx/wiki/Backend-Ideas-List)
