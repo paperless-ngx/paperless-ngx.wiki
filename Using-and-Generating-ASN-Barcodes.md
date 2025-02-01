@@ -5,7 +5,7 @@ On this page information on the use, generation, and supply of ASN-Barcodes shal
 
 Best have a look at the [barcode-Section](https://docs.paperless-ngx.com/configuration/#barcodes) from the configuration.
 
-__Note on small (9mm x 9mm) barcodes__
+__Note on small (9mm x 9mm) barcodes__\
 When using small barcodes like on Avery L4731REV and a scanning-resolution of 300dpi, set the Options [PAPERLESS_CONSUMER_BARCODE_UPSCALE=1.5](https://docs.paperless-ngx.com/configuration/#PAPERLESS_CONSUMER_BARCODE_UPSCALE) and [PAPERLESS_CONSUMER_BARCODE_DPI=600](https://docs.paperless-ngx.com/configuration/#PAPERLESS_CONSUMER_BARCODE_DPI).
 
 ## Sources to buy printed Labels
