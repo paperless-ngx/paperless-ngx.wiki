@@ -16,7 +16,7 @@ None mentioned yet. I found them very expensive in comparison to remvable labes 
 
 ### Avery L4731REV-Labels (25.4mm x 10mm)
 
-* <https://tobiasmaier.info/asn-qr-code-label-generator/> A Online tool to generate Lables for [Avery L4731REV](https://www.avery-zweckform.com/produkt/universal-etiketten-l4731rev-25) labels by Tobiasd L. Maier can be found
+* [Here](https://tobiasmaier.info/asn-qr-code-label-generator/), an online tool to generate lables for [Avery L4731REV](https://www.avery-zweckform.com/produkt/universal-etiketten-l4731rev-25) can be found (by Tobias L. Maier)
 * Latex Script to generate labels for Avery [Avery L4731REV](https://www.avery-zweckform.com/produkt/universal-etiketten-l4731rev-25), see below
 
 ### Latex-Document for L4731REV Removable Labels
