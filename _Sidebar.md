@@ -6,8 +6,6 @@
     - [Reverse Proxies](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-a-Reverse-Proxy-with-Paperless-ngx)
     - [Security Tools](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-Security-Tools-with-Paperless-ngx)
     - [Email OAuth Apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Email-OAuth-App-Setup)
-- Guides
-    - [Using Docker Image (GER)](https://github.com/paperless-ngx/paperless-ngx/wiki/First-Using-Docker-Image-in-German)
 - Examples
     - [Pre Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
     - [Post Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
