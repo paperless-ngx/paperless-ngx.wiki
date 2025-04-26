@@ -161,7 +161,8 @@ Below is a simple example Caddy configuration running on same host
 }
 ```
 
-Below is a more in-depth, although not comprehensive, Caddy configuration running on different host
+Below is a more in-depth, although not comprehensive, Caddy configuration running on different host compatible with [Caddy+CloudflareDNS](https://github.com/silycr/caddy-cloudflaredns)
+
 
 ```
 # Global Options Block
