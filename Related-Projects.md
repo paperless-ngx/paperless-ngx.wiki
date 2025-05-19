@@ -73,6 +73,8 @@ If you're one of them, please reach out and we can add your project to the list 
    Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
 - [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [baruchiro](https://github.com/baruchiro)<br>
    A community-driven fork of nloui’s MCP server, fully open source and migrated to TypeScript. Enables AI clients (like Claude Desktop) to manage Paperless-ngx via MCP, with a focus on extensibility and community contributions.
+- [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Flo-R1der](https://github.com/Flo-R1der)<br>
+   Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location).
 
 # Scripts
 
