@@ -65,15 +65,15 @@ If you're one of them, please reach out and we can add your project to the list 
 
 - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
     Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
-- [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [Icereed](https://github.com/icereed)<br>
+- [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [icereed](https://github.com/icereed)<br>
     A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
 - [paperless-ai](https://github.com/clusterzx/paperless-ai): <kbd>JavaScript/NodeJS</kbd> by [Clusterzx](https://github.com/clusterzx)<br>
     An automated document analyzer for Paperless-ngx using OpenAI API to automatically analyze and tag your documents and add correspondents.
-- [paperless-mcp](https://github.com/nloui/paperless-mcp): <kbd>JavaScript/NodeJS</kbd> by [nloui](https://github.com/nloui)<br>
+- [paperless-mcp](https://github.com/nloui/paperless-mcp): <kbd>JavaScript/NodeJS</kbd> by [Nick Loui](https://github.com/nloui)<br>
    Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
-- [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [baruchiro](https://github.com/baruchiro)<br>
+- [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [Baruch Odem](https://github.com/baruchiro)<br>
    A community-driven fork of nloui’s MCP server, fully open source and migrated to TypeScript. Enables AI clients (like Claude Desktop) to manage Paperless-ngx via MCP, with a focus on extensibility and community contributions.
-- [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Flo-R1der](https://github.com/Flo-R1der)<br>
+- [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Florian Frei](https://github.com/Flo-R1der)<br>
    Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location).
 
 # Scripts
