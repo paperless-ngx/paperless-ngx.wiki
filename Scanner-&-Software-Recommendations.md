@@ -82,7 +82,8 @@ Name | OS | FTP | NFS | SMB | SMTP | WebDAV | Paperless API | Recommended By
 [OpenScan](https://github.com/Ethereal-Developers-Inc/OpenScan) | [Android](https://play.google.com/store/apps/details?id=com.ethereal.openscan) |   |   |   |   |         |               | [benjaminfrank](https://github.com/benjaminfrank)
 [QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/us/app/quickscan-scanner-text-ocr/id1513790291) |   |   | yes   |   | yes     | yes (user/pass or token)     | [holzhannes](https://github.com/holzhannes)
 [Swift Paperless](https://github.com/paulgessinger/swift-paperless) | [iOS](https://apps.apple.com/app/swift-paperless/id6448698521) |   |   |   |   |         | yes (user/pass)      |[benonymity](https://github.com/benonymity) 
-[Scanly](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) | [iOS](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) |   |   |   |   |         | yes (token)    | [adamgolczak](https://github.com/adamgolczak)
+[Scanly](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) | [iOS](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) |   |   |   |   |         | yes (token)    | [adamgolczak](https://github.com/adamgolczak)|
+|[Less Paper](https://apps.apple.com/de/app/less-paper/id6464425056) | [iOS](https://apps.apple.com/de/app/less-paper/id6464425056) | | | | | | yes (user/pass) | [mirisbowring](https://github.com/mirisbowring) |
 
 On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects) to “Share” the documents produced by these scanner apps with Paperless.
 
