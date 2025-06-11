@@ -8,16 +8,15 @@ Paperless operates by watching a folder for new files so doesn’t care what sca
 
 Brand | Model | FTP | SFTP | NFS | SMB | SMTP | API<sub><sup>[[1]](#fnote1)</sup></sub> | Recommended By |
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
-Brother | [ADS-1000W](https://www.brother.de/scanner/ads-1000w) | yes  |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile)
-Brother | [ADS-1100W](https://support.brother.com/g/b/downloadtop.aspx?c=fr&lang=fr&prod=ads1100w_eu_as_cn) | yes |   |   |   |   |   | [ytzelf](https://github.com/ytzelf)
-Brother | [ADS-1200](https://www.brother.de/scanner/ads-1200) |  yes |  yes | yes  |  yes | yes  |  yes  | [christf](https://github.com/christf) linux, push-to-scan, FTP/SFTP/NFS/SMB/SMTP/api-upload via brscan-skey & script, see https://github.com/paperless-ngx/paperless-ngx/discussions/3946
-Brother | [ADS-1500W](https://www.brother.ca/en/p/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
+Brother | [ADS-1000W](https://www.brother-usa.com/products/ads1000w) | yes  |   |   |   |   |  | [CitizenStile](https://github.com/CitizenStile) [ytzelf](https://github.com/ytzelf) 
+Brother | [ADS-1200](https://www.brother-usa.com/products/ads1200) |  yes |  yes | yes  |  yes | yes  |  yes  | [christf](https://github.com/christf) linux, push-to-scan, FTP/SFTP/NFS/SMB/SMTP/api-upload via brscan-skey & script, see https://github.com/paperless-ngx/paperless-ngx/discussions/3946
+Brother | [ADS-1500W](https://www.brother-usa.com/products/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
 Brother | [ADS-1600W](https://www.brother-usa.com/products/ads1600w) | yes |   |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [ADS-1700W](https://www.brother-usa.com/products/ads1700w) | yes | yes |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [ADS-1800W](https://www.brother-usa.com/products/ads1800w) | yes | yes |   | yes | yes |   | [ghmax](https://github.com/ghmax)
 Brother | [ADS-2400N](https://www.brother-usa.com/products/ads2400n) | yes | yes |   | yes | yes |   | [oliboehm](https://github.com/oliboehm)
 Brother | [ADS-2600We](https://support.brother.com/g/b/producttop.aspx?c=gb&lang=en&prod=ads2600we_eu_as_cn) | yes | yes |   | yes | yes |   | [nodecentral](https://github.com/nodecentral)
-Brother | [ADS-2700W](https://support.brother.com/g/b/downloadtop.aspx?c=us_ot&lang=en&prod=ads2700w_us_eu_as) | yes | yes |   | yes | yes |   | [ajfriesen](https://github.com/ajfriesen)
+Brother | [ADS-2700W](https://www.brother-usa.com/products/ads2700w) | yes | yes |   | yes | yes |   | [ajfriesen](https://github.com/ajfriesen)
 Brother | [ADS-2800W](https://www.brother-usa.com/products/ads2800w) | yes | yes |   | yes | yes |   | [philpagel](https://github.com/philpagel)
 Brother | [ADS-3300W](https://www.brother-usa.com/products/ads3300w) | yes | yes |   | yes | yes |   | [bcthebc](https://github.com/bcthebc)
 Brother | [ADS-4300N](https://www.brother-usa.com/products/ads4300n) | yes | yes |   | yes | yes |   | [derlucas](https://github.com/derlucas)
