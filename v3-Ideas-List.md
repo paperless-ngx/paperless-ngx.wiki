@@ -1,3 +1,25 @@
+## Table of Contents
+
+* [Breaking Changes](#breaking-changes)
+    * [Removing GPG / Encryption](#removing-gpg--encryption)
+    * [Settings Updates](#settings-updates)
+    * [Regex Everywhere](#regex-everywhere)
+    * [Re-design parsing/consumption chain](#re-design-parsingconsumption-chain)
+    * [Actual Plugins](#actual-plugins)
+    * [Simpler consumer](#simpler-consumer)
+    * [Transition to Alpine container](#transition-to-alpine-container)
+    * [Ditch celery for Huey](#ditch-celery-for-huey)
+* [Improved Tasks](#improved-tasks)
+* [External Services](#external-services)
+    * [External OCR](#external-ocr)
+    * [External Machine Learning](#external-machine-learning)
+* [Separate OCR from Archive](#separate-ocr-from-archive)
+* [Django Ninja](#django-ninja)
+    * [Blockers](#blockers)
+* [Vector Embeddings](#vector-embeddings)
+* [New Sanity Checker](#new-sanity-checker)
+* [Testing Updates](#testing-updates)
+
 ## Breaking Changes
 
 ### Removing GPG / Encryption
