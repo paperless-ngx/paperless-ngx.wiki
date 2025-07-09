@@ -9,6 +9,7 @@
     * [Simpler consumer](#simpler-consumer)
     * [Transition to Alpine container](#transition-to-alpine-container)
     * [Ditch celery for Huey](#ditch-celery-for-huey)
+    * [Move to Postgres Only](#postgres-only)
 * [Improved Tasks](#improved-tasks)
 * [External Services](#external-services)
     * [External OCR](#external-ocr)
@@ -86,6 +87,13 @@
 - Celery is big and bulky, with support for memcached, sqs, etc, which we don't need
 - Huey also has nice Django integrations, like for database connections, which we kind of hacked into Celery
 - Would need to use its signals to implement task tracking, but the Django celery integrate is pretty "meh"
+
+### Postgres Only
+
+- Can remove type-specific code / workarounds
+- Can safely implement some new features (accent folding)
+- Simplify support etc.
+- Downside is of course forced migration for users
 
 ## Improved Tasks
 
