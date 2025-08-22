@@ -23,6 +23,8 @@ If you're one of them, please reach out and we can add your project to the list 
 - **Desktop**
   - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
     Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
+  - [PaperleyyUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
+   Upload documents to your self-hosted [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) via right-click (Windows) or by dropping files onto the Dock (macOS)
 - **Cross-Device**
   - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
     A native Swift/SwiftUI client. Works offline and supports network scanners.
