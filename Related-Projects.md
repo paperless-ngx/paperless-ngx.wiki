@@ -80,12 +80,12 @@ If you're one of them, please reach out and we can add your project to the list 
 
 # Scripts
 
-- [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner) & Contributors<br>
+- [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner) & Others<br>
     A community-sourced collection of (not only) Shell scripts around Paperless-ngx.
 - [paperless-ngx-postprocessor](https://github.com/jgillula/paperless-ngx-postprocessor): <kbd>Python</kbd> by [Jeremy Gillula](https://github.com/jgillula)<br>
     A powerful and customizable postprocessing script to automatically set titles, ASNs, and created dates based on data extracted from the contents of your documents.
 - [paperless-tsa](https://github.com/Butanal/paperless-tsa): <kbd>Shell</kbd> by [Butanal](https://github.com/Butanal)<br>
-    Post-consume script for paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority.
+    Post-consume script for paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority (TSA).
 
 # Hosting Providers
 
