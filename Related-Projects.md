@@ -58,7 +58,7 @@ If you're one of them, please reach out and we can add your project to the list 
     An asynchronous library for the Paperless-ngx document manager.
 - [Paperless-ngx Document Data Exporter (dde)](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>
     A template for Microsoft Excel to export document data to Excel via REST API
-- [Paperless Export API](https://github.com/McTristan/ExportPaperless): <kbd>.NET</kbd> by [Sandro Lange](https://github.com/McTristan/)<br>
+- [Paperless Export API](https://github.com/McTristan/ExportPaperless): <kbd>C#</kbd> by [Sandro Lange](https://github.com/McTristan/)<br>
     A .NET 8 based Web API to access the Paperless-ngx API and export documents and metadata into a .zip-file containing an Excel file with all the metadata and the corresponding .pdf files.
 
 # Monitoring
