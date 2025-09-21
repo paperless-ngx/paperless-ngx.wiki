@@ -56,7 +56,7 @@ If you're one of them, please reach out and we can add your project to the list 
     A command-line interface for Paperless-ngx.
 - [paperless-rs](https://github.com/boul2gom/paperless-rs): <kbd>Rust</kbd> by [boul2gom](https://github.com/boul2gom)<br>
     An asynchronous library for the Paperless-ngx document manager.
-- [paperless-dde](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>A template for Microsoft Excel to export document data to Excel via REST API
+- [Paperless-ngx Document Data Exporter (dde)](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>A template for Microsoft Excel to export document data to Excel via REST API
 
 # Monitoring
 
