@@ -51,7 +51,7 @@ When using a domain subpath (e.g. `/paperless`), you need to set `PAPERLESS_FORC
         location /paperless/ {
 
             # Adjust host and port as required.
-            proxy_pass http://localhost:8000/;
+            proxy_pass http://localhost:8000;
         ...
 ```
 
