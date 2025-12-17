@@ -39,6 +39,7 @@ Brother | [DCP-L3510CDW](https://www.brother.co.uk/printers/laser-printers/dcp-l
 Brother | [DCP-9020CDW](https://store.brother.de/catalogs/brothergermany/geraete/laser/dcp/dcp9020cdw) | yes |   |   | yes | yes |   | [silaskreuze2008](https://github.com/silaskreuze2008)
 Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb5350/specification.html) |   |   |   | yes<sub>[[2]](#fnote2)</sub> | yes |   | [eingemaischt](https://github.com/eingemaischt)
 Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | yes<sub>[[2]](#fnote2) [[3]](#fnote3)</sub> | yes |   | [mhelff](https://github.com/mhelff)
+Canon | [MF443DW](https://www.canon.de/business/products/office-printers/multifunction/black-and-white/i-sensys-mf440-series/specifications/) | yes |   |   | yes | yes |   | [PMiBu](https://github.com/PMiBu)
 Canon | [MF633C/635C](https://www.canon.de/business-printers-and-faxes/i-sensys-mf630-series/specifications/) | yes |   |   | yes | yes |   | [Skram-de](https://github.com/Skram-de)
 Canon | [MF645Cx](https://store.canon.de/canon-i-sensys-mf645cx-4-in-1-farblaser-multifunktionssystem/3102C026/) | yes |   |   | yes | yes |   | [gruessung](https://github.com/gruessung)
 Canon | [MF754CDW](https://store.canon.de/canon-i-sensys-mf754cdw-farblaser-multifunktionssystem/5455C020/) |  |   |   | yes | |   | [lordleicester](https://github.com/lordleicester)
