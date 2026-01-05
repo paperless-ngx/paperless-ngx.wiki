@@ -1,9 +1,6 @@
 [Nginx](#nginx) | [Nginx Proxy Manager](#nginx-proxy-manager-npm) | [Apache](#apache) | [Caddy](#caddy) | [Traefik](#traefik) 
 
-If you want to expose paperless to the internet, you should hide it
-behind a reverse proxy with SSL enabled. The officially supported method is Nginx.
-
-If you get a `CSRF verification failed` error upon login, your compose or .env file is missing a valid [PAPERLESS_URL](https://docs.paperless-ngx.com/configuration/#PAPERLESS_URL) value.
+If you want to expose paperless to the internet, ensure you place it behind a reverse proxy with SSL enabled. This also requires setting the [PAPERLESS_URL](https://docs.paperless-ngx.com/configuration/#PAPERLESS_URL) value correctly.
 
 # Nginx
 
