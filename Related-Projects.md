@@ -31,7 +31,7 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
    Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
-   Upload documents to your self-hosted [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) via right-click (Windows) or by dropping files onto the Dock (macOS).
+   Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br> Scan client that can scan from your scanner and upload directly to paperless instance.
 
 ### Mobile & Desktop
