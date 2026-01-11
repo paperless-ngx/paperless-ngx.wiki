@@ -7,7 +7,7 @@ Paperless has been around for a while now, and people have built tools that inte
 _Please note that the current Paperless-ngx team does not explicitly endorse, support or contribute to any of the projects / tools listed here._
 
 If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself.  
-[Mobile](#mobile) | [Desktop](#desktop) | [Cross-Device](#cross-device)
+[Mobile](#mobile) | [Desktop](#desktop) | [Mobile & Desktop](#mobile--desktop)
 
 ### Mobile
  - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
