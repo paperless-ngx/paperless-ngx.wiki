@@ -6,33 +6,39 @@ Paperless has been around for a while now, and people have built tools that inte
 
 _Please note that the current Paperless-ngx team does not explicitly endorse, support or contribute to any of the projects / tools listed here._
 
-If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself. Current projects include:
+If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself.  
+[Mobile](#mobile) | [Desktop](#desktop) | [Cross-Device](#cross-device)
 
-- **Mobile**
-  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
-    A modern, feature rich app for Paperless-ngx.
-  - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> by [Quinn Casey](https://github.com/qcasey)<br>
-    Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
-  - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
-    Free, feature-rich app, that supports scanning directly into Paperless.
-  - [Scan4Paperless](https://apps.apple.com/us/app/scan4paperless/id1629964055): <kbd>iOS</kbd> by Christian Hofmann<br>
-    Scanning & feeding your Paperless instance made easy.
+### Mobile
+ - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
+   Native app for interacting with a Paperless-ngx installation to manage documents.
+ - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
+   A modern unofficial client for Paperless NGX (API version 9).
+ - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
+   Free, feature-rich app, that supports scanning directly into Paperless.
+ - [Paperless Document Scanner](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454): <kbd>iOS</kbd> by [Dennis App Development](https://dennisappdevelopment.nl/)<br>
+   Document scanner app for Paperless-ngx.
+ - [Paperless Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>Android</kbd> by: [Germán Martín](https://github.com/gmag11)<br>
+   A simple Android app to upload documents to a Paperless-NGX server using the native share intent.
+ - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
+   A modern, feature rich app for Paperless-ngx.
+ - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> by [Quinn Casey](https://github.com/qcasey)<br>
+   Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
 
-  See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
+See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
-- **Desktop**
-  - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
-    Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
-  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
-   Upload documents to your self-hosted [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) via right-click (Windows) or by dropping files onto the Dock (macOS)
-  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br> Scan client that can scan from your scanner and upload directly to paperless instance.
-- **Cross-Device**
-  - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
-    A native Swift/SwiftUI client. Works offline and supports network scanners.
-  - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
-    Native app for interacting with a Paperless-ngx installation to manage documents.
-  - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
-    Yet another native iOS app for paperless-ngx (supporting forward-auth like Authelia or Authentik).
+### Desktop
+ - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
+   Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
+ - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
+   Upload documents to your self-hosted [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) via right-click (Windows) or by dropping files onto the Dock (macOS).
+ - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br> Scan client that can scan from your scanner and upload directly to paperless instance.
+
+### Mobile & Desktop
+ - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
+   A native Swift/SwiftUI client. Works offline and supports network scanners.
+ - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
+   Yet another native iOS app for paperless-ngx (supporting forward-auth like Authelia or Authentik).
 
 <details>
 <summary>Former Projects</summary><br>
@@ -40,15 +46,14 @@ If you're one of them, please reach out and we can add your project to the list 
 - **Mobile**
   - [~~Paperless App~~](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> by [Johann Bauer](https://github.com/bauerj)<br>
     A mobile application for Paperless-ngx.
+  - [~~Scan4Paperless~~](https://apps.apple.com/us/app/scan4paperless/id1629964055): <kbd>iOS</kbd> by Christian Hofmann<br>
+    Scanning & feeding your Paperless instance made easy.
 - **Desktop**
   - [~~Paperless Desktop~~](https://github.com/thomasbrueggemann/paperless-desktop): <kbd>macOS</kbd> by [Thomas Brüggemann](https://github.com/thomasbrueggemann)<br>
     macOS app that uses the paperless API to manage your document scans.
 </details>
 
 # API Clients
-
-- [Paperless Mobile](https://github.com/astubenbord/paperless-mobile/): <kbd>Dart</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
-    Uses its own API client.
 - [Paperhooks](https://github.com/hansmi/paperhooks/): <kbd>Go</kbd> by [Michael Hanselmann](https://github.com/hansmi)<br>
     Toolkit for writing consumption hooks, includes a REST API client.
 - [PyPaperless](https://github.com/tb1337/paperless-api): <kbd>Python</kbd> by [Tobias Schulz](https://github.com/tb1337)<br>
