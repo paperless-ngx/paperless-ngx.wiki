@@ -13,7 +13,7 @@ Brother | [ADS-1200](https://www.brother-usa.com/products/ads1200) |  yes |  yes
 Brother | [ADS-1500W](https://www.brother-usa.com/products/ads1500w) | yes |   |   | yes | yes |   | [danielquinn](https://github.com/danielquinn)
 Brother | [ADS-1600W](https://www.brother-usa.com/products/ads1600w) | yes |   |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [ADS-1700W](https://www.brother-usa.com/products/ads1700w) | yes | yes |   | yes | yes |   | [holzhannes](https://github.com/holzhannes)
-Brother | [ADS-1800W](https://www.brother-usa.com/products/ads1800w) | yes | yes |   | yes | yes |   | [ghmax](https://github.com/ghmax)
+Brother | [ADS-1800W](https://www.brother-usa.com/products/ads1800w) | yes | yes | no | yes | yes |   | [ghmax](https://github.com/ghmax), [gatto](https://github.com/gatto)
 Brother | [ADS-2400N](https://www.brother-usa.com/products/ads2400n) | yes | yes |   | yes | yes |   | [oliboehm](https://github.com/oliboehm)
 Brother | [ADS-2600We](https://support.brother.com/g/b/producttop.aspx?c=gb&lang=en&prod=ads2600we_eu_as_cn) | yes | yes |   | yes | yes |   | [nodecentral](https://github.com/nodecentral)
 Brother | [ADS-2700W](https://www.brother-usa.com/products/ads2700w) | yes | yes |   | yes | yes |   | [ajfriesen](https://github.com/ajfriesen)
