@@ -29,6 +29,7 @@ Brother | [MFC-J6930DW](https://www.brother.ca/en/p/MFCJ6930DW) | yes |   |   
 Brother | [MFC-L2750DW](https://www.brother.de/drucker/laserdrucker/mfc-l2750dw) | yes |   |   | yes | yes |   | [muued](https://github.com/muued)
 Brother | [MFC-L2860DW](https://store.brother.co.uk/catalogs/brotheruk/devices/laser/mfc/mfcl3740cdwe) | yes |   |   |  | yes |   | [m-ober](https://github.com/m-ober)
 Brother | [MFC-L2900DW](https://www.brother-usa.com/products/mfcl2900dw) | yes |   |   | yes |  |   | [tousheroux](https://github.com/tousheroux)
+Brother | [MFC-L2960DW](https://store.brother.co.uk/devices/laser/mfc/mfcl2960dw) | yes |   |   | yes | yes |   | [Jacob-JA-Shanks](https://github.com/Jacob-JA-Shanks)
 Brother | [MFC-L3740CDW](https://www.brother-usa.com/products/mfcl3740cdw) | yes |   |   | yes | yes |   | [essys](https://github.com/essys)
 Brother | [MFC-L5850DW](https://www.brother-usa.com/products/mfcl5850dw) | yes |   |   |   | yes |   | [holzhannes](https://github.com/holzhannes)
 Brother | [MFC-L8690CDW](https://www.brother.de/support/mfc-l8690cdw)| yes |   |   | yes |   |   | [toertsche](https://github.com/toertsche)
