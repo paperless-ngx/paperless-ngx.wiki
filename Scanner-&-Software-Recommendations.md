@@ -39,6 +39,7 @@ Brother | [MFC-9140CDN](https://www.brother.co.uk/printers/laser-printers/mfc914
 Brother | [MFC-9142CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [REOLDEV](https://github.com/REOLDEV)
 Brother | [DCP-L3510CDW](https://www.brother.co.uk/printers/laser-printers/dcp-l3510cdw) | yes |   |   | yes | yes |   | [puralpha](https://github.com/puralpha)
 Brother | [DCP-9020CDW](https://store.brother.de/catalogs/brothergermany/geraete/laser/dcp/dcp9020cdw) | yes |   |   | yes | yes |   | [silaskreuze2008](https://github.com/silaskreuze2008)
+Canon | [Maxify MB 2750](https://www.canon-europe.com/printers/inkjet/maxify/maxify_mb2750_series/specifications) |   |   |   | yes<sub>[[2]](#fnote2)</sub> | yes |   | [renepusch](https://github.com/renepusch)
 Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb5350/specification.html) |   |   |   | yes<sub>[[2]](#fnote2)</sub> | yes |   | [eingemaischt](https://github.com/eingemaischt)
 Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | yes<sub>[[2]](#fnote2) [[3]](#fnote3)</sub> | yes |   | [mhelff](https://github.com/mhelff)
 Canon | [MF443DW](https://www.canon.de/business/products/office-printers/multifunction/black-and-white/i-sensys-mf440-series/specifications/) | yes |   |   | yes | yes |   | [PMiBu](https://github.com/PMiBu)
