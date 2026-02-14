@@ -43,7 +43,8 @@ The `PAPERLESS_URL` configuration variable is also required when using a
 reverse proxy; consider setting `PAPERLESS_USE_X_FORWARD_HOST=true`,  `PAPERLESS_USE_X_FORWARD_PORT=true` and `PAPERLESS_PROXY_SSL_HEADER='["HTTP_X_FORWARDED_PROTO", "https"]'`. Please refer to the [hosting and security](https://docs.paperless-ngx.com/configuration/#hosting-and-security) docs.
 
 When using a domain subpath (e.g. `/paperless`), you need to set `PAPERLESS_FORCE_SCRIPT_NAME=/paperless` and ensure the proxy_pass setup strips that prefix:
-```
+
+```nginx
         ...
         location /paperless/ {
 
@@ -162,7 +163,7 @@ Below is an example of an apache2 conf file that you may customize to fit your e
 
 Below is a simple example Caddy configuration running on same host
 
-```
+```caddy
 :80 {
     reverse_proxy http://localhost:8000 {
         header_down Referrer-Policy "strict-origin-when-cross-origin"
@@ -173,7 +174,7 @@ Below is a simple example Caddy configuration running on same host
 Below is a more in-depth, although not comprehensive, Caddy configuration running on different host compatible with [Caddy+CloudflareDNS](https://github.com/silycr/caddy-cloudflaredns)
 
 
-```
+```caddy
 # Global Options Block
 {
 }
@@ -230,7 +231,7 @@ Below is an example Traefik configuration you would add to the webserver contain
 - Change the hostname to your own.
 - Adjust the entrypoints if needed. Usually `websecure`, some people have it setup as `https`.
 
-```
+```yaml
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=traefik_proxy"
