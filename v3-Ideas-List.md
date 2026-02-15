@@ -1,7 +1,7 @@
 ## Table of Contents
 
 * [Breaking Changes](#breaking-changes)
-    * [Removing GPG / Encryption](#removing-gpg--encryption)
+    * [x] [Removing GPG / Encryption](#removing-gpg--encryption)
     * [Settings Updates](#settings-updates)
     * [Regex Everywhere](#regex-everywhere)
     * [Re-design parsing/consumption chain](#re-design-parsingconsumption-chain)
@@ -28,6 +28,8 @@
 - Encrypting documents unsupported since 0.9, many years ago
 - Provides no benefit
 - Does still linger in the code base here and there
+
+*Completed in [#11850](https://github.com/paperless-ngx/paperless-ngx/pull/11850)*
 
 ### Settings Updates
 
