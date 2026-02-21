@@ -58,7 +58,7 @@ Epson | [WF-7840](https://epson.com/For-Work/Printers/Inkjet/WorkForce-Pro-WF-78
 Fujitsu | [ix500](http://www.fujitsu.com/us/products/computing/peripheral/scanners/scansnap/ix500/) | yes |   |   |   |   |   | [eonist](https://github.com/eonist)
 Fujitsu | [N1800](https://www.pfu.ricoh.com/global/scanners/fi/discontinued/n1800/) | yes |   |   | yes | yes |   | [thiemo](https://github.com/thiemo)
 Fujitsu | [N7100](https://www.pfu.ricoh.com/global/scanners/fi/discontinued/n7100/) | yes |   |   | yes | yes |   | [thiemo](https://github.com/thiemo)
-Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) | yes |   |   | yes |   |   | [jonaswinkler](https://github.com/jonaswinkler)
+Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) |  |   |   |  |   |   | USB only, see [discussion](https://github.com/paperless-ngx/paperless-ngx/discussions/12113#discussioncomment-15852423)
 HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | |   |   | yes | yes |  | [glassbox_sco](https://github.com/glassbox_sco)
 Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | yes |   |   | yes | yes  |   | [tooomm](https://github.com/tooomm)
 | Kyocera | [ECOSYS m6526cdn](https://www.kyoceradocumentsolutions.de/de/support/downloads.name-L2RlL2RlL21mcC9FQ09TWVNNNjUyNkNETg==.html) | yes | | | yes | yes | | [randrej](https://github.com/randrej) |
