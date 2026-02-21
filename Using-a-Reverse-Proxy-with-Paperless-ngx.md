@@ -224,6 +224,33 @@ paperless.ProxiedExample.domain {
 }
 ```
 
+## Caddy and cloudflared (Cloudflare tunnel)
+
+I had to use this configuration to [allow CORS](https://enable-cors.org/server_caddy.html) through Caddy and a cloudflared tunnel, otherwise The WebSocket Connection would fail on the System Status UI. Gemini also advised the @trusted_origin statement for app compatibility. ([me](https://github.com/oilervoss))
+```
+paperless.mysite.com {
+        @trusted_origin header Origin https://paperless.mysite.com
+        handle {
+                header {
+                        Access-Control-Allow-Origin "{header.Origin}"
+                        Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+                        Access-Control-Allow-Headers "Content-Type, Authorization, X-CSRFToken, X-Requested-With"
+                        Access-Control-Max-Age "86400"
+                        Access-Control-Expose-Headers "Content-Disposition"
+                        Vary "Origin"
+                }
+        }
+        @cors_preflight method OPTIONS
+        handle @cors_preflight {
+                respond "" 204
+        }
+        reverse_proxy http://localhost:8000
+
+}
+``` 
+
+
+
 # Traefik
 
 Below is an example Traefik configuration you would add to the webserver container.
