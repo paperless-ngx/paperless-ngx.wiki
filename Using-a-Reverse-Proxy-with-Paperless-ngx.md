@@ -226,26 +226,32 @@ paperless.ProxiedExample.domain {
 
 ## Caddy and cloudflared (Cloudflare tunnel)
 
-I had to use this configuration to [allow CORS](https://enable-cors.org/server_caddy.html) through Caddy and a cloudflared tunnel, otherwise The WebSocket Connection would fail on the System Status UI. Gemini also advised the @trusted_origin statement for app compatibility. ([me](https://github.com/oilervoss))
+I had to use this configuration to [allow CORS](https://enable-cors.org/server_caddy.html) through Caddy, Cloudflare tunnel (by clourdflared), and Authelia for authentication. Any other configuration makes The WebSocket Connection fail on the System Status UI. Gemini fixed some logic mistakes from the source page and advised the Access-Control-Expose-Headers statement for app compatibility. ([me](https://github.com/oilervoss))
 ```
 paperless.mysite.com {
+        # Matchers
+        @cors_preflight method OPTIONS
         @trusted_origin header Origin https://paperless.mysite.com
-        handle {
+        # 1. Handle Preflight
+        handle @cors_preflight {
                 header {
-                        Access-Control-Allow-Origin "{header.Origin}"
+                        Access-Control-Allow-Origin "https://paperless.mysite.com"
                         Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
                         Access-Control-Allow-Headers "Content-Type, Authorization, X-CSRFToken, X-Requested-With"
                         Access-Control-Max-Age "86400"
-                        Access-Control-Expose-Headers "Content-Disposition"
-                        Vary "Origin"
+                        Vary Origin
                 }
-        }
-        @cors_preflight method OPTIONS
-        handle @cors_preflight {
                 respond "" 204
         }
-        reverse_proxy http://localhost:8000
-
+        # 2. Handle Actual Requests
+        handle {
+                header @trusted_origin {
+                        Access-Control-Allow-Origin "{header.Origin}"
+                        Access-Control-Expose-Headers "Content-Disposition"
+                        Vary Origin
+                }
+                reverse_proxy localhost:8000
+        }
 }
 ``` 
 
