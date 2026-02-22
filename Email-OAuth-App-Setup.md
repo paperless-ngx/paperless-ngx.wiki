@@ -12,11 +12,15 @@ See https://support.google.com/cloud/answer/6158849
 
 3. In the Cloud Console, navigate to the **“APIs & Services”** > **“OAuth Consent Screen”** section and create a screen. Make no changes to the "Scopes" page.
 
-4. Under **"Credentials"** create a new **"OAuth client ID"**, choose a web application and set the **authorized javascript origins** and **redirect URI**
+4. Under **"Audience"** invite yourself to the project by **"Add user"** under Test users.
 
-5. Obtain Client ID and Client Secret. Simply copy it in your created "OAuth 2.0 Client IDs" in "Credentials" (Or download the `.json` files)
+5. Under **"Credentials"** create a new **"OAuth client ID"**, choose a web application and set the **authorized javascript origins** (e.g. https://paperless.domain.com) and **redirect URI** (e.g. https://paperless.domain.com/api/oauth/callback/)
+
+6. Obtain Client ID and Client Secret. Simply copy it in your created "OAuth 2.0 Client IDs" in "Credentials" (Or download the `.json` files)
 
 6. Set the appropriate [config variables](https://docs.paperless-ngx.com/configuration/#email_oauth).
+
+7. Re-deploy Paperless NGX, and **"Connect Gmail Account"** button will appear under Mail Settings
 
 ### Outlook
 
