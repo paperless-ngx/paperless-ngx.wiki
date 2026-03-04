@@ -42,6 +42,7 @@ See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-registe
 
 Notes:
 
+* After connecting your outlook account in the paperless web UI, the Username field is your email address.
 * When using Outlook, you may need to change the character set in Paperless-ngx to `US-ASCII` in order to process emails.  
 * Enable IMAP access to apps:  
 > > [outlook.live.com](http://outlook.live.com/) >> Settings >> Forwarding and IMAP >> POP and IMAP >> enable 'Let devices and Apps use IMAP' >> Save  
