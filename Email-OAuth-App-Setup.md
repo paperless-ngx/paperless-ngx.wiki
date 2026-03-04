@@ -29,15 +29,15 @@ See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-registe
 1. Login to the Azure portal, open the App registrations page, and click New registration.
 
 2. Choose the account type (single tenant vs multi-tenant).
-   For personal M365 accounts use the option `Accounts in any organizational directory (Any Microsoft Entra ID tenant - Multitenant) and personal Microsoft accounts (e.g. Skype, Xbox)`.
+   For personal M365 accounts use the option `Any Entra ID Tenant + Personal Microsoft accounts`.
 
-3. Set redirect URI. https://example.domain/api/oauth/callback/
+3. Set redirect URI to your own public facing domain with the callback path appended. Example: `https://example.domain/api/oauth/callback/`
 
-4. Navigate to the Authentication tab. Set "Implicit grant and hybrid flows" to allow both access and id tokens,
+4. Navigate to the API permissions tab and Add a permission. Click Microsoft Graph, Delegated permissions, and check `IMAP.AccessAsUser.All`, `offline_access`, `email`, `openid`, and `profile`. Hit Add permissions to save.
 
-5. Navigate to the Certificates & Secrets tab and add a new secret and note this **value** (not ID).
+5. Navigate to the Certificates & secrets tab and add a new Client secret and note this **value** (not ID).
 
-8. Finally, on the "Overview" tab obtain the "Application (client) ID"
+6. Finally, on the "Overview" tab obtain the "Application (client) ID".
 
 Notes:
 
