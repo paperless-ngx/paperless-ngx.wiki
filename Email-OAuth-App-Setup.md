@@ -18,9 +18,9 @@ See https://support.google.com/cloud/answer/6158849
 
 6. Obtain Client ID and Client Secret. Simply copy it in your created "OAuth 2.0 Client IDs" in "Credentials" (Or download the `.json` files)
 
-6. Set the appropriate [config variables](https://docs.paperless-ngx.com/configuration/#email_oauth).
+7. Set the appropriate [config variables](https://docs.paperless-ngx.com/configuration/#email_oauth).
 
-7. Re-deploy Paperless NGX, and **"Connect Gmail Account"** button will appear under Mail Settings
+8. Re-deploy Paperless NGX, and **"Connect Gmail Account"** button will appear under Mail Settings
 
 ### Outlook
 
@@ -28,16 +28,17 @@ See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-registe
 
 1. Login to the Azure portal, open the App registrations page, and click New registration.
 
-2. Choose the account type (single tenant vs multi-tenant).
-   For personal M365 accounts use the option `Any Entra ID Tenant + Personal Microsoft accounts`.
+2. Choose the Supported account types dropdown. For personal M365 accounts, use the option `Any Entra ID Tenant + Personal Microsoft accounts`.
 
-3. Set redirect URI to your own public facing domain with the callback path appended. Example: `https://example.domain/api/oauth/callback/`
+3. Set the platform to `Web` and redirect URI to your own public facing domain with the callback path appended. Example: `https://example.domain/api/oauth/callback/`
 
-4. Navigate to the API permissions tab and Add a permission. Click Microsoft Graph, Delegated permissions, and check `IMAP.AccessAsUser.All`, `offline_access`, `email`, `openid`, and `profile`. Hit Add permissions to save.
+4. Navigate to the Authentication (Preview) tab, then Settings, then check `ID tokens (used for implicit and hybrid flows)`.
 
-5. Navigate to the Certificates & secrets tab and add a new Client secret and note this **value** (not ID).
+5. Navigate to the API permissions tab and Add a permission. Click Microsoft Graph, Delegated permissions, and check `IMAP.AccessAsUser.All`, `offline_access`, `email`, `openid`, and `profile`. Hit Add permissions to save.
 
-6. Finally, on the "Overview" tab obtain the "Application (client) ID".
+6. Navigate to the Certificates & secrets tab and add a new Client secret and note this **value** (not ID).
+
+7. Finally, on the "Overview" tab obtain the "Application (client) ID".
 
 Notes:
 
