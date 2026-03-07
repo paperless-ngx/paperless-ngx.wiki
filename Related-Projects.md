@@ -24,7 +24,8 @@ If you're one of them, please reach out and we can add your project to the list 
    A modern, feature rich app for Paperless-ngx.
  - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> by [Quinn Casey](https://github.com/qcasey)<br>
    Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
- - [Keeplys](https://apps.apple.com/us/app/keeplys/id6756133878): <kbd>iOS</kbd> by James Samuel </br> Document scanning app that [feeds to your Paperless instance](https://keeplys.com/blog/paperless-ngx-integration-guide/). It integrates with Paperless instance directly. 
+ - [Keeplys](https://keeplys.com): <kbd>[iOS](https://apps.apple.com/us/app/keeplys/id6756133878)</kbd> by James Samuel<br>
+   Document scanning app that integrates with Paperless-ngx and [feeds directly to your instance](https://keeplys.com/blog/paperless-ngx-integration-guide/).
 
 See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
