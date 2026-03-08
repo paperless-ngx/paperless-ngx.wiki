@@ -85,6 +85,8 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
    Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
  - [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [Baruch Odem](https://github.com/baruchiro)<br>
    A community-driven fork of nloui’s MCP server, fully open source and migrated to TypeScript. Enables AI clients (like Claude Desktop) to manage Paperless-ngx via MCP, with a focus on extensibility and community contributions.
+ - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
+   Manage Paperless-NGX documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents
  - [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Florian Frei](https://github.com/Flo-R1der)<br>
    Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location, like ownCloud or OpenCloud).
  - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
