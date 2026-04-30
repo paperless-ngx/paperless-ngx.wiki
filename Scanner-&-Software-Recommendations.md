@@ -37,7 +37,7 @@ Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | yes | �
 Brother | [MFC-8950DW](https://www.brother-usa.com/products/mfc8950dw) | yes |   |   | yes | yes |   | [philpagel](https://github.com/philpagel)
 Brother | [MFC-9140CDN](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [Obidose](https://github.com/obidose)
 Brother | [MFC-9142CDN](https://www.brother.co.uk/printers/laser-printers/mfc9340cdw) | yes |   |   | yes |   |   | [REOLDEV](https://github.com/REOLDEV)
-Brother | [MFC-9340CDW](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | yes |   |   | [BBooDad](https://github.com/BBooDad)
+Brother | [MFC-9340CDW](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | yes |   |   | ? |   |   | [BBooDad](https://github.com/BBooDad)
 Brother | [DCP-L3510CDW](https://www.brother.co.uk/printers/laser-printers/dcp-l3510cdw) | yes |   |   | yes | yes |   | [puralpha](https://github.com/puralpha)
 Brother | [DCP-9020CDW](https://store.brother.de/catalogs/brothergermany/geraete/laser/dcp/dcp9020cdw) | yes |   |   | yes | yes |   | [silaskreuze2008](https://github.com/silaskreuze2008)
 Canon | [Maxify MB 2750](https://www.canon-europe.com/printers/inkjet/maxify/maxify_mb2750_series/specifications) |   |   |   | yes<sub>[[2]](#fnote2)</sub> | yes |   | [renepusch](https://github.com/renepusch)
