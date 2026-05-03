@@ -12,13 +12,13 @@ If you're one of them, please reach out and we can add your project to the list 
  - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
    Native app for interacting with a Paperless-ngx installation to manage documents.
  - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
-   A modern unofficial client for Paperless NGX (API version 9).
+   A modern unofficial client for Paperless-ngx (API v9).
  - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
-   Free, feature-rich app, that supports scanning directly into Paperless.
+   Free, feature-rich app, that supports scanning directly into Paperless-ngx.
  - [Paperless Document Scanner](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454): <kbd>iOS</kbd> by [Dennis App Development](https://dennisappdevelopment.nl/)<br>
    Document scanner app for Paperless-ngx.
  - [Paperless Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>Android</kbd> by: [Germán Martín](https://github.com/gmag11)<br>
-   A simple Android app to upload documents to a Paperless-NGX server using the native share intent.
+   A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
    A modern, feature rich app for Paperless-ngx.
  - [Paperless Share](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> by [Quinn Casey](https://github.com/qcasey)<br>
@@ -34,13 +34,13 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
    Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br>
-   Scan client that can scan from your scanner and upload directly to paperless instance.
+   Scan client that scans from your scanner and uploads directly to your Paperless-ngx instance.
 
 ### Mobile & Desktop
  - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
    A native Swift/SwiftUI client. Works offline and supports network scanners.
  - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
-   Yet another native iOS app for paperless-ngx (supporting forward-auth like Authelia or Authentik).
+   Yet another native iOS app for Paperless-ngx (supporting forward-auth like Authelia or Authentik).
 
 <details>
 <summary>Former Projects</summary><br>
@@ -49,11 +49,11 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
   - [~~Paperless App~~](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> by [Johann Bauer](https://github.com/bauerj)<br>
     A mobile application for Paperless-ngx.
   - [~~Scan4Paperless~~](https://apps.apple.com/us/app/scan4paperless/id1629964055): <kbd>iOS</kbd> by Christian Hofmann<br>
-    Scanning & feeding your Paperless instance made easy.
+    Scanning & feeding your Paperless-ngx instance made easy.
 
 - **Desktop**
   - [~~Paperless Desktop~~](https://github.com/thomasbrueggemann/paperless-desktop): <kbd>macOS</kbd> by [Thomas Brüggemann](https://github.com/thomasbrueggemann)<br>
-    macOS app that uses the paperless API to manage your document scans.
+    macOS app that uses the Paperless-ngx API to manage your document scans.
 </details>
 
 # API Clients
@@ -86,7 +86,7 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  - [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [Baruch Odem](https://github.com/baruchiro)<br>
    A community-driven fork of nloui’s MCP server, fully open source and migrated to TypeScript. Enables AI clients (like Claude Desktop) to manage Paperless-ngx via MCP, with a focus on extensibility and community contributions.
  - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
-   Manage Paperless-NGX documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents
+   Manage Paperless-ngx documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents
  - [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Florian Frei](https://github.com/Flo-R1der)<br>
    Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location, like ownCloud or OpenCloud).
  - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
@@ -101,7 +101,7 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  - [Paperless ASN List Exporter](https://github.com/jimmy-ck/paperless-asn-list): <kbd>Python</kbd> by [Christopher](https://github.com/jimmy-ck)<br>
    Python script that fetches documents within a specified ASN range via API from Paperless-ngx, optionally group them by custom fields (e.g., "StorageBox"), and export the results to tab-separated CSV files.
  - [paperless-tsa](https://github.com/Butanal/paperless-tsa): <kbd>Shell</kbd> by [Butanal](https://github.com/Butanal)<br>
-   Post-consume script for paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority (TSA).
+   Post-consume script for Paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority (TSA).
 
 # Hosting Providers
 _As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here.  
