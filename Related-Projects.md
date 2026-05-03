@@ -96,6 +96,8 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
  - [plasn](https://github.com/peterthepeter/plasn): <kbd>TypeScript</kbd> by [peterthepeter](https://github.com/[peterthepeter](https://github.com/peterthepeter))<br>
    Browser-based ASN label and separator sheet generator for Paperless-ngx.
+ - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
+   An extension to `paperless-ngx` enabling local language model based workflow automation.
 
 # Scripts
  - [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner) & Others<br>
