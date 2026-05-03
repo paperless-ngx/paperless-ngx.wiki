@@ -69,6 +69,8 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
    A template for Microsoft Excel to export document data to Excel via REST API.
  - [Paperless Export API](https://github.com/McTristan/ExportPaperless): <kbd>C#</kbd> by [Sandro Lange](https://github.com/McTristan/)<br>
    A .NET 8 based Web API to access the Paperless-ngx API and export documents and metadata into a .zip-file containing an Excel file with all the metadata and the corresponding .pdf files.
+ - [Paperless-ngx-Export](https://github.com/steffenglock/Paperless-ngx-Export-): <kbd>Python</kbd> by [Steffen Glock](https://github.com/steffenglock)<br>
+   A web interface for querying, filtering, and exporting document metadata as CSV from Paperless-ngx.
 
 # Monitoring
  - [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter): <kbd>Go</kbd> by [Michael Hanselmann](https://github.com/hansmi)<br>
@@ -92,6 +94,8 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
  - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
    AI-powered document processing middleware for Paperless-ngx.
  Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
+ - [plasn](https://github.com/peterthepeter/plasn): <kbd>TypeScript</kbd> by [peterthepeter](https://github.com/[peterthepeter](https://github.com/peterthepeter))<br>
+   Browser-based ASN label and separator sheet generator for Paperless-ngx.
 
 # Scripts
  - [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner) & Others<br>
