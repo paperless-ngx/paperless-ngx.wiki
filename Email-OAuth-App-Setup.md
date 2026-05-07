@@ -22,6 +22,8 @@ See https://support.google.com/cloud/answer/6158849
 
 8. Re-deploy Paperless NGX, and **"Connect Gmail Account"** button will appear under Mail Settings
 
+> **Note:** If the OAuth consent screen publishing status is set to **Testing**, Google refresh tokens for the `https://mail.google.com/` scope expire after 7 days. To avoid `Failed to refresh oauth token` errors, set the app to **In Production**. See: https://developers.google.com/identity/protocols/oauth2?hl=en#expiration
+
 ### Outlook
 
 See https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app and https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis
