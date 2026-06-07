@@ -1,11 +1,14 @@
-[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-Ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
-
-# Mobile & Desktop Apps
 Paperless has been around for a while now, and people have built tools that interact with it.
 
 _Please note that the current Paperless-ngx team does not explicitly endorse, support or contribute to any of the projects / tools listed here._
 
-If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself.  
+If you're one of them, please reach out and we can add your project to the list or you can update this wiki yourself. 
+
+[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-Ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
+
+<br>
+
+# Mobile & Desktop Apps 
 [Mobile](#mobile) | [Desktop](#desktop) | [Mobile & Desktop](#mobile--desktop)
 
 ### Mobile
