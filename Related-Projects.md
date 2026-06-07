@@ -33,6 +33,12 @@ If you're one of them, please reach out and we can add your project to the list 
 
 See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
+### Mobile & Desktop
+ - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
+   A native Swift/SwiftUI client. Works offline and supports network scanners.
+ - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
+   Yet another native iOS app for Paperless-ngx (supporting forward-auth like Authelia or Authentik).
+
 ### Desktop
  - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
    Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
@@ -40,12 +46,6 @@ See also the Wiki page about recommended [mobile scanner apps](https://github.co
    Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br>
    Scan client that scans from your scanner and uploads directly to your Paperless-ngx instance.
-
-### Mobile & Desktop
- - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
-   A native Swift/SwiftUI client. Works offline and supports network scanners.
- - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
-   Yet another native iOS app for Paperless-ngx (supporting forward-auth like Authelia or Authentik).
 
 <details>
 <summary>Former Projects</summary><br>
