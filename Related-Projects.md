@@ -15,6 +15,8 @@ If you're one of them, please reach out and we can add your project to the list 
 
 ### Mobile
 _List in alphabetical order_
+ - [Archi — Paperless Scanner](https://apps.apple.com/app/id6762153317): <kbd>iOS</kbd> by Arne Stenmanns<br>
+   Full Paperless-ngx client with on-device AI (Gemma 4) for metadata extraction before upload. Offline-first with local draft queue. OCR via Apple Vision — no cloud.
  - [Keeplys](https://keeplys.com): <kbd>[iOS](https://apps.apple.com/us/app/keeplys/id6756133878)</kbd> by James Samuel<br>
    Document scanning app that integrates with Paperless-ngx and [feeds directly to your instance](https://keeplys.com/blog/paperless-ngx-integration-guide/).
  - [Paperless Document Scanner](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454): <kbd>iOS</kbd> by [Dennis App Development](https://dennisappdevelopment.nl/)<br>
