@@ -64,9 +64,9 @@ This page is here to help you find one that works right for you based on recomme
 | Fujitsu | [N7100](https://www.pfu.ricoh.com/global/scanners/fi/discontinued/n7100/) | ✓ |   |   | ✓ | ✓ |   |   | [thiemo](https://github.com/thiemo)
 | Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) |  |   |   |  |   |   |   | USB only, see [Discussion](https://github.com/paperless-ngx/paperless-ngx/discussions/12113#discussioncomment-15852423)
 | HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | |   |   | ✓ | ✓ |   |   | [glassbox_sco](https://github.com/glassbox_sco)
-| Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | ✓ |   |   | ✓ | ✓  |   |   | [tooomm](https://github.com/tooomm)
 | Kyocera | [ECOSYS m6526cdn](https://www.kyoceradocumentsolutions.de/de/support/downloads.name-L2RlL2RlL21mcC9FQ09TWVNNNjUyNkNETg==.html) | ✓ | | | ✓ | ✓ |   |   | [randrej](https://github.com/randrej) |
-| PFU Limited / Fujitsu / Ricoh | [ScanSnap iX1600](https://www.pfu-us.ricoh.com/scanners/scansnap/iX1600) |   |   |   | ✓<sup>[[5]](#fnote5)</sup> | (✓)<sup>[[6]](#fnote6)</sup>  |   |   | [jerodg](https://github.com/jerodg) |
+| Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | ✓ |   |   | ✓ | ✓  |   |   | [tooomm](https://github.com/tooomm)
+| PFU Limited (Ricoh) / Fujitsu | [ScanSnap iX1600](https://www.pfu-us.ricoh.com/scanners/scansnap/iX1600) |   |   |   | ✓<sup>[[5]](#fnote5)</sup> | (✓)<sup>[[6]](#fnote6)</sup>  |   |   | [jerodg](https://github.com/jerodg) |
 
 [<a name="fnote1">1</a>]: _Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST, see [API Scanning Setup](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#api-scanning-setup)._
 
@@ -92,12 +92,11 @@ Apps specifically for scanning are recommended.
 | [Genius Scan](https://www.thegrizzlylabs.com/genius-scan) | [Android](https://play.google.com/store/apps/details?id=com.thegrizzlylabs.geniusscan.free), [iOS](https://apps.apple.com/app/genius-scan-pdf-scanner/id377672876) | ✓ |  | ✓ | ✓ | ✓ |   |   | [hannahswain](https://github.com/hannahswain) |
 | Less Paper | [iOS](https://apps.apple.com/app/less-paper/id6464425056) |   |   |   |   |   | ✓ |   | [mirisbowring](https://github.com/mirisbowring) |
 | [OpenScan](https://github.com/Ethereal-Developers-Inc/OpenScan) | [Android](https://play.google.com/store/apps/details?id=com.ethereal.openscan) |   |   |   |   |   |   |   | [benjaminfrank](https://github.com/benjaminfrank) |
+| Paperless Document Scanner | [iOS](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454) |   |   |   |   |   | ✓ |   | [victortowers](https://github.com/victortowers) |
 | [Paperparrot](https://paperparrot.me) | [iOS](https://apps.apple.com/app/paperparrot/id1663665267) |   |   |   |   |   | ✓ | ✓ | [thiemo](https://github.com/thiemo) |
 | [QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/app/quickscan-scanner-text-ocr/id1513790291) |   |   | ✓ |   | ✓ | ✓ |   | [holzhannes](https://github.com/holzhannes) |
 | Scanly | [iOS](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) |   |   |   |   |   | ✓ |   | [adamgolczak](https://github.com/adamgolczak) |
 | [Swift Paperless](https://github.com/paulgessinger/swift-paperless) | [iOS](https://apps.apple.com/app/swift-paperless/id6448698521) |   |   |   |   |   | ✓ | ✓ | [benonymity](https://github.com/benonymity) |
-| Paperless Document Scanner | [iOS](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454) |   |   |   |   |   | ✓ |   | [victortowers](https://github.com/victortowers) |
-
 
 On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects) to “Share” the documents produced by these scanner apps with Paperless.
 
