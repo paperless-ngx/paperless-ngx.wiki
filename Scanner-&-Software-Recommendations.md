@@ -87,7 +87,7 @@ This page is here to help you find one that works right for you based on recomme
 You can use your phone to “scan” documents. The regular camera app will work, but may have too low contrast for OCR to work well. If you do not mind using cloud storage services like Dropbox or OneDrive, they have simple scanning capabilities build into their apps as well.  
 Apps specifically for scanning are recommended.
 
-| Name | OS | FTP | NFS | SMB | SMTP | WebDAV | API<sup>[[7]](#fnote1)</sup> | Custom HTTP Headers | Recommended By |
+| Name | OS | FTP | NFS | SMB | SMTP | WebDAV | API<sup>[[7]](#fnote7)</sup> | Custom HTTP Headers | Recommended By |
 | ---- | -- | :-: | :-: | :-: | :--: | :----: | :--------------------------: | :-----------------: | -------------- |
 | [Genius Scan](https://www.thegrizzlylabs.com/genius-scan) | [Android](https://play.google.com/store/apps/details?id=com.thegrizzlylabs.geniusscan.free), [iOS](https://apps.apple.com/app/genius-scan-pdf-scanner/id377672876) | ✓ |  | ✓ | ✓ | ✓ |   |   | [hannahswain](https://github.com/hannahswain) |
 | Less Paper | [iOS](https://apps.apple.com/app/less-paper/id6464425056) |   |   |   |   |   | ✓ |   | [mirisbowring](https://github.com/mirisbowring) |
@@ -104,7 +104,7 @@ On **Android**, you can use these applications in combination with one of the [P
 On **iOS**, you can share the scanned documents via iOS Sharing to e.g. mail, WebDav or FTP apps to make them available in Paperless. Apple's Files app support connecting to network shares as well.
 There is also an **iOS Shortcut** that allows you to directly upload text, PDF and image documents available [here](https://www.icloud.com/shortcuts/dab4224978ff48ad8bacf1e224529324). Please note, the shortcut only works for documents downloaded to iCloud / the device, in other words not directly from a URL.
 
-[<a name="fnote1">7</a>]: _Apps with **Paperless API** support can upload documents directly to Paperless without another application, just by providing the URL and an authentication (credentials or token)._
+[<a name="fnote7">7</a>]: _Apps with **Paperless API** support can upload documents directly to Paperless without another application, just by providing the URL and an authentication (credentials or token)._
 
 <br>
 
