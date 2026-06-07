@@ -26,7 +26,7 @@ If you're one of them, please reach out and we can add your project to the list 
    A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
    A modern, feature rich app for Paperless-ngx.
- - [Paperless NGX Uploader](https://f-droid.org/de/packages/net.gmartin.paperlessngx_uploader): <kbd>Android</kbd> by [Germán Martín](https://github.com/gmag11)<br>
+ - [Paperless NGX Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>[Android](https://f-droid.org/de/packages/net.gmartin.paperlessngx_uploader/)</kbd> by [Germán Martín](https://github.com/gmag11)<br>
    Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
  - [Keeplys](https://keeplys.com): <kbd>[iOS](https://apps.apple.com/us/app/keeplys/id6756133878)</kbd> by James Samuel<br>
    Document scanning app that integrates with Paperless-ngx and [feeds directly to your instance](https://keeplys.com/blog/paperless-ngx-integration-guide/).
