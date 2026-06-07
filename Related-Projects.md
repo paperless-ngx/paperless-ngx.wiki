@@ -14,111 +14,120 @@ If you're one of them, please reach out and we can add your project to the list 
 [Mobile](#mobile) | [Desktop](#desktop) | [Mobile & Desktop](#mobile--desktop)
 
 ### Mobile
- - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
-   Native app for interacting with a Paperless-ngx installation to manage documents.
- - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
-   A modern unofficial client for Paperless-ngx (API v9).
- - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
-   Free, feature-rich app, that supports scanning directly into Paperless-ngx.
+_List in alphabetical order_
+ - [Keeplys](https://keeplys.com): <kbd>[iOS](https://apps.apple.com/us/app/keeplys/id6756133878)</kbd> by James Samuel<br>
+   Document scanning app that integrates with Paperless-ngx and [feeds directly to your instance](https://keeplys.com/blog/paperless-ngx-integration-guide/).
  - [Paperless Document Scanner](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454): <kbd>iOS</kbd> by [Dennis App Development](https://dennisappdevelopment.nl/)<br>
    Document scanner app for Paperless-ngx.
- - [Paperless Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>Android</kbd> by: [Germán Martín](https://github.com/gmag11)<br>
-   A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
    A modern, feature rich app for Paperless-ngx.
  - [Paperless NGX Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>[Android](https://f-droid.org/de/packages/net.gmartin.paperlessngx_uploader/)</kbd> by [Germán Martín](https://github.com/gmag11)<br>
    Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
- - [Keeplys](https://keeplys.com): <kbd>[iOS](https://apps.apple.com/us/app/keeplys/id6756133878)</kbd> by James Samuel<br>
-   Document scanning app that integrates with Paperless-ngx and [feeds directly to your instance](https://keeplys.com/blog/paperless-ngx-integration-guide/).
+ - [Paperless Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>Android</kbd> by: [Germán Martín](https://github.com/gmag11)<br>
+   A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
+ - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
+   A modern unofficial client for Paperless-ngx (API v9).
+ - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
+   Free, feature-rich app, that supports scanning directly into Paperless-ngx.
+ - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
+   Native app for interacting with a Paperless-ngx installation to manage documents.
 
 See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
 ### Mobile & Desktop
- - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
-   A native Swift/SwiftUI client. Works offline and supports network scanners.
+_List in alphabetical order_
  - [Less Paper](https://apps.apple.com/app/apple-store/id6464425056): <kbd>macOS/iOS/iPadOS</kbd> by [AptumTek](https://aptumtek.com/)<br>
    Yet another native iOS app for Paperless-ngx (supporting forward-auth like Authelia or Authentik).
+ - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
+   A native Swift/SwiftUI client. Works offline and supports network scanners.
 
 ### Desktop
- - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
-   Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
+_List in alphabetical order_
  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
    Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br>
    Scan client that scans from your scanner and uploads directly to your Paperless-ngx instance.
+ - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
+   Scan and prepare (crop, deskew, OCR, ...) your documents for use in Paperless-ngx.
 
 <details>
 <summary>Former Projects</summary><br>
 
-- **Mobile**
+- **Mobile** _(List in alphabetical order)_
   - [~~Paperless App~~](https://github.com/bauerj/paperless_app): <kbd>Android</kbd> by [Johann Bauer](https://github.com/bauerj)<br>
     A mobile application for Paperless-ngx.
-  - [~~Scan4Paperless~~](https://apps.apple.com/us/app/scan4paperless/id1629964055): <kbd>iOS</kbd> by Christian Hofmann<br>
-    Scanning & feeding your Paperless-ngx instance made easy.
   - [~~Paperless Share~~](https://github.com/qcasey/paperless_share): <kbd>Android</kbd> by [Quinn Casey](https://github.com/qcasey)<br>
     Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
+  - [~~Scan4Paperless~~](https://apps.apple.com/us/app/scan4paperless/id1629964055): <kbd>iOS</kbd> by Christian Hofmann<br>
+    Scanning & feeding your Paperless-ngx instance made easy.
 
-- **Desktop**
+- **Desktop** _(List in alphabetical order)_
   - [~~Paperless Desktop~~](https://github.com/thomasbrueggemann/paperless-desktop): <kbd>macOS</kbd> by [Thomas Brüggemann](https://github.com/thomasbrueggemann)<br>
     macOS app that uses the Paperless-ngx API to manage your document scans.
+
 </details>
 
 # API Clients
+_List in alphabetical order_
  - [Paperhooks](https://github.com/hansmi/paperhooks/): <kbd>Go</kbd> by [Michael Hanselmann](https://github.com/hansmi)<br>
    Toolkit for writing consumption hooks, includes a REST API client.
- - [PyPaperless](https://github.com/tb1337/paperless-api): <kbd>Python</kbd> by [Tobias Schulz](https://github.com/tb1337)<br>
-   Asynchronous wrapper for the REST API.
- - [Paperless-ngx CLI](https://github.com/marcelbrueckner/paperless-ngx-cli): <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner)<br>
-   A command-line interface for Paperless-ngx.
- - [paperless-rs](https://github.com/boul2gom/paperless-rs): <kbd>Rust</kbd> by [boul2gom](https://github.com/boul2gom)<br>
-   An asynchronous library for the Paperless-ngx document manager.
- - [Paperless-ngx Document Data Exporter (dde)](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>
-   A template for Microsoft Excel to export document data to Excel via REST API.
  - [Paperless Export API](https://github.com/McTristan/ExportPaperless): <kbd>C#</kbd> by [Sandro Lange](https://github.com/McTristan/)<br>
    A .NET 8 based Web API to access the Paperless-ngx API and export documents and metadata into a .zip-file containing an Excel file with all the metadata and the corresponding .pdf files.
+ - [Paperless-ngx CLI](https://github.com/marcelbrueckner/paperless-ngx-cli): <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner)<br>
+   A command-line interface for Paperless-ngx.
+ - [Paperless-ngx Document Data Exporter (dde)](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>
+   A template for Microsoft Excel to export document data to Excel via REST API.
  - [Paperless-ngx-Export](https://github.com/steffenglock/Paperless-ngx-Export-): <kbd>Python</kbd> by [Steffen Glock](https://github.com/steffenglock)<br>
    A web interface for querying, filtering, and exporting document metadata as CSV from Paperless-ngx.
+ - [paperless-rs](https://github.com/boul2gom/paperless-rs): <kbd>Rust</kbd> by [boul2gom](https://github.com/boul2gom)<br>
+   An asynchronous library for the Paperless-ngx document manager.
+ - [PyPaperless](https://github.com/tb1337/paperless-api): <kbd>Python</kbd> by [Tobias Schulz](https://github.com/tb1337)<br>
+   Asynchronous wrapper for the REST API.
 
 # Monitoring
+_List in alphabetical order_
  - [prometheus-paperless-exporter](https://github.com/hansmi/prometheus-paperless-exporter): <kbd>Go</kbd> by [Michael Hanselmann](https://github.com/hansmi)<br>
    A [Prometheus](https://prometheus.io/) metrics exporter. Uses the REST API.
 
 # Add-Ons
+_List in alphabetical order_
  - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
    Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
- - [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [icereed](https://github.com/icereed)<br>
-   A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
+ - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
+   Manage Paperless-ngx documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents
  - [paperless-ai](https://github.com/clusterzx/paperless-ai): <kbd>JavaScript/NodeJS</kbd> by [Clusterzx](https://github.com/clusterzx)<br>
    An automated document analyzer for Paperless-ngx using OpenAI API to automatically analyze and tag your documents and add correspondents.
+ - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
+   AI-powered document processing middleware for Paperless-ngx.
+ Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
+ - [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [icereed](https://github.com/icereed)<br>
+   A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
+ - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
+   An extension to `paperless-ngx` enabling local language model based workflow automation.
  - [paperless-mcp](https://github.com/nloui/paperless-mcp): <kbd>JavaScript/NodeJS</kbd> by [Nick Loui](https://github.com/nloui)<br>
    Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
  - [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [Baruch Odem](https://github.com/baruchiro)<br>
    A community-driven fork of nloui’s MCP server, fully open source and migrated to TypeScript. Enables AI clients (like Claude Desktop) to manage Paperless-ngx via MCP, with a focus on extensibility and community contributions.
- - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
-   Manage Paperless-ngx documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents
  - [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Florian Frei](https://github.com/Flo-R1der)<br>
    Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location, like ownCloud or OpenCloud).
- - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
-   AI-powered document processing middleware for Paperless-ngx.
- Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
  - [plasn](https://github.com/peterthepeter/plasn): <kbd>TypeScript</kbd> by [peterthepeter](https://github.com/[peterthepeter](https://github.com/peterthepeter))<br>
    Browser-based ASN label and separator sheet generator for Paperless-ngx.
- - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
-   An extension to `paperless-ngx` enabling local language model based workflow automation.
 
 # Scripts
+_List in alphabetical order_
+ - [Paperless ASN List Exporter](https://github.com/jimmy-ck/paperless-asn-list): <kbd>Python</kbd> by [Christopher](https://github.com/jimmy-ck)<br>
+   Python script that fetches documents within a specified ASN range via API from Paperless-ngx, optionally group them by custom fields (e.g., "StorageBox"), and export the results to tab-separated CSV files.
  - [Paperless Scripts Collection](https://github.com/marcelbrueckner/paperless.sh): <kbd>Shell</kbd> <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner) & Others<br>
    A community-sourced collection of (not only) Shell scripts around Paperless-ngx.
  - [paperless-ngx-postprocessor](https://github.com/jgillula/paperless-ngx-postprocessor): <kbd>Python</kbd> by [Jeremy Gillula](https://github.com/jgillula)<br>
    A powerful and customizable postprocessing script to automatically set titles, ASNs, and created dates based on data extracted from the contents of your documents.
- - [Paperless ASN List Exporter](https://github.com/jimmy-ck/paperless-asn-list): <kbd>Python</kbd> by [Christopher](https://github.com/jimmy-ck)<br>
-   Python script that fetches documents within a specified ASN range via API from Paperless-ngx, optionally group them by custom fields (e.g., "StorageBox"), and export the results to tab-separated CSV files.
  - [paperless-tsa](https://github.com/Butanal/paperless-tsa): <kbd>Shell</kbd> by [Butanal](https://github.com/Butanal)<br>
    Post-consume script for Paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority (TSA).
 
 # Hosting Providers
-_As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here.  
-List in alphabetical order_
+> As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here.  
+
+_List in alphabetical order_
 
 - [Cloudron](https://www.cloudron.io/store/com.paperlessng.cloudronapp.html)
 - [DigitizerSpace](https://www.digitizerspace.com/solutions/paperless)
