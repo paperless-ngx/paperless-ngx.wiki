@@ -126,6 +126,9 @@ _List in alphabetical order_
  - [paperless-tsa](https://github.com/Butanal/paperless-tsa): <kbd>Shell</kbd> by [Butanal](https://github.com/Butanal)<br>
    Post-consume script for Paperless-ngx, allowing to automatically timestamp uploaded documents against an RFC 3161 timestamping authority (TSA).
 
+- [PaperSnap](https://github.com/miya1434/PaperSnap): <kbd>Powershell 5.1</kbd> by [Miya1434](https://github.com/miya1434)<br>
+  A lightweight tool to upload images directly from your Windows clipboard to Paperless-ngx with dynamic tag auto-completion, automatic tag creation, notes support, and a background AutoHotkey global launcher.
+
 # Hosting Providers
 > As noted above, the Paperless-ngx team does not explicitly verify or endorse any of the products listed here.  
 
