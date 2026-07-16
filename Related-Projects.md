@@ -93,6 +93,8 @@ _List in alphabetical order_
 
 # Add-Ons
 _List in alphabetical order_
+ - [notionless](https://github.com/Script-hpp/notionless): <kbd>Rust</kbd> by [Script-hpp](https://github.com/Script-hpp)<br>
+   One-way sync from a Notion database into Paperless-ngx as Markdown documents, diffed by content hash rather than timestamps.
  - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
    Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
  - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
