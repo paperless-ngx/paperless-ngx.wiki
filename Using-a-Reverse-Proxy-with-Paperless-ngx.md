@@ -274,3 +274,68 @@ Below is an example Traefik configuration you would add to the webserver contain
       - "traefik.http.routers.paperless.tls.certresolver=letsencrypt"
       - "traefik.http.services.paperless.loadbalancer.server.port=8000"
 ```
+
+
+# Troubleshooting
+
+## CSRF verification failed / "Origin checking failed - null does not match any trusted origins"
+
+If login fails with a CSRF `403` even though `PAPERLESS_URL` (or
+`PAPERLESS_CSRF_TRUSTED_ORIGINS`/`PAPERLESS_ALLOWED_HOSTS`) is set correctly, and your
+container logs show:
+
+```
+[WARNING] [django.security.csrf] Forbidden (Origin checking failed - null does not match any trusted origins.)
+```
+
+...suspect your reverse proxy (or something upstream of it, e.g. a base OS image's default
+config) is sending a `Referrer-Policy: no-referrer` response header. This applies regardless
+of which proxy you're using (Nginx, Apache, Caddy, Traefik, NPM) — the mechanism below is
+proxy-agnostic, only the fix syntax differs.
+
+Per the [Fetch/HTML living standard](https://fetch.spec.whatwg.org/#append-a-request-origin-header),
+browsers apply the *same* policy that governs the `Referer` header to the `Origin` header on
+same-origin POST-navigation requests (e.g. submitting the login form) — `no-referrer` makes
+the browser send a literal `Origin: null`, and Django's CSRF middleware then rejects it, since
+`null` can never be a trusted origin. This reproduces identically in current Firefox and
+Chromium (verified via packet capture) — it's specified browser behaviour, not a bug in one
+browser.
+
+This is easy to miss because:
+- It only breaks form-based (non-GET) navigations — the login **page** itself, and any
+  JSON/fetch-based API calls, are unaffected, so everything looks fine until you actually submit.
+- The `Referrer-Policy` your own vhost config sets (see the per-proxy examples above) does
+  not necessarily "win". If any earlier or global config (a base-image default, a
+  distro-provided hardening template, another server-level context — this is a known default
+  on **DietPi**, see [MichaIng/DietPi#3675](https://github.com/MichaIng/DietPi/issues/3675))
+  also sets this header, you can end up sending it *twice*, and simply re-setting it in your
+  own vhost does not reliably override the earlier value.
+
+**Fix, Apache** (verified): a plain `Header set`/`Header always set` does **not** reliably
+override a `Referrer-Policy` value already present from elsewhere in the merged config — use
+`Header edit`/`Header always edit` instead, which rewrites a matching existing value in place:
+```apache
+Header edit Referrer-Policy "no-referrer" "same-origin"
+Header always edit Referrer-Policy "no-referrer" "same-origin"
+```
+
+**Fix, Nginx** (untested, but Nginx has the analogous gotcha — `add_header` also does not
+remove/replace a header already set by the upstream/proxied response on its own): hide the
+upstream header first, then set your own:
+```nginx
+proxy_hide_header Referrer-Policy;
+add_header Referrer-Policy "same-origin" always;
+```
+
+**Fix, Caddy/Traefik:** not tested against this specific scenario — if you hit this on either,
+please report back so this section can be extended.
+
+To confirm this is your issue: check the *actual* outgoing response headers
+(`curl -I` against your public URL — look for `Referrer-Policy: no-referrer`, possibly
+appearing twice), or capture the real request your browser sends (e.g. `tcpdump` on the
+loopback interface between your proxy and Paperless, if they're on the same host) and look
+for `Origin: null` on the failing POST to `/accounts/login/`.
+
+(See also: [#5684](https://github.com/paperless-ngx/paperless-ngx/discussions/5684),
+[#10177](https://github.com/paperless-ngx/paperless-ngx/discussions/10177) — same symptom,
+this is the underlying mechanism.)
