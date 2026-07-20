@@ -16,6 +16,29 @@ http {
 
     server {
 
+        # Referrer-Policy: no-referrer everywhere except the login page, which needs
+        # same-origin so Django's CSRF check gets a real Origin header instead of "null"
+        # on the login POST (see Troubleshooting below). proxy_hide_header clears any
+        # Referrer-Policy already set upstream/elsewhere before add_header sets your own.
+        location = /accounts/login/ {
+
+            proxy_pass http://localhost:8000;
+
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";
+
+            proxy_redirect off;
+            proxy_set_header Host $host:$server_port;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Host $server_name;
+            proxy_set_header X-Forwarded-Proto $scheme;
+
+            proxy_hide_header Referrer-Policy;
+            add_header Referrer-Policy "same-origin" always;
+        }
+
         location / {
 
             # Adjust host and port as required. 
@@ -33,7 +56,9 @@ http {
             proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
             proxy_set_header X-Forwarded-Host $server_name;
             proxy_set_header X-Forwarded-Proto $scheme;
-            add_header Referrer-Policy "strict-origin-when-cross-origin";
+
+            proxy_hide_header Referrer-Policy;
+            add_header Referrer-Policy "no-referrer" always;
         }
     }
 }
@@ -127,7 +152,19 @@ Below is an example of an apache2 conf file that you may customize to fit your e
     Header always set X-Robots-Tag none
     Header always set X-XSS-Protection "1; mode=block"
     Header always set X-Frame-Options "SAMEORIGIN"
-    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+### Referrer-Policy: no-referrer except on the login page, where Django's CSRF check needs a
+### same-origin Origin header (not "null") on the login POST — see Troubleshooting below.
+### Uses `onsuccess unset` + `always set`, not `always set` alone: mod_headers keeps these in
+### two separate tables, so a plain override here would not reliably beat a Referrer-Policy
+### already set upstream/globally (e.g. a distro default) ###
+    <If "%{REQUEST_URI} =~ m#^/accounts/login/#">
+        Header onsuccess unset Referrer-Policy
+        Header always set Referrer-Policy "same-origin"
+    </If>
+    <Else>
+        Header onsuccess unset Referrer-Policy
+        Header always set Referrer-Policy "no-referrer"
+    </Else>
     RequestHeader set X-Real-IP %{REMOTE_ADDR}s
 ### Lax CSP and will not score the best on Mozilla Observatory or other platforms alike, but won't need to be updated with version changes ###
     Header always set Content-Security-Policy "default-src 'none'; base-uri 'self'; font-src 'self' data: ${public_url}; media-src 'self' blob: data: https: ${public_url}; script-src 'self' 'unsafe-inline' ${public_url}; style-src 'self' 'unsafe-inline' ${public_url}; img-src 'self' data: blob: https: ${public_url}; worker-src * blob:; frame-src 'self' https://${public_url}; connect-src 'self' wss: https: ${public_url}; form-action 'self'; frame-ancestors 'self' https://${public_url} https://my.domain https://*.my.domain; manifest-src 'self'; object-src 'self' https://${public_url}"
@@ -165,8 +202,15 @@ Below is a simple example Caddy configuration running on same host
 
 ```caddy
 :80 {
+    # Referrer-Policy: no-referrer everywhere except the login page, which needs
+    # same-origin so Django's CSRF check gets a real Origin header instead of "null"
+    # on the login POST (see Troubleshooting below).
+    @login path /accounts/login/
+    reverse_proxy @login http://localhost:8000 {
+        header_down Referrer-Policy "same-origin"
+    }
     reverse_proxy http://localhost:8000 {
-        header_down Referrer-Policy "strict-origin-when-cross-origin"
+        header_down Referrer-Policy "no-referrer"
     }
 }
 ```
@@ -288,10 +332,10 @@ container logs show:
 [WARNING] [django.security.csrf] Forbidden (Origin checking failed - null does not match any trusted origins.)
 ```
 
-...suspect your reverse proxy (or something upstream of it, e.g. a base OS image's default
-config) is sending a `Referrer-Policy: no-referrer` response header. This applies regardless
-of which proxy you're using (Nginx, Apache, Caddy, Traefik, NPM) — the mechanism below is
-proxy-agnostic, only the fix syntax differs.
+...suspect a `Referrer-Policy: no-referrer` response header, coming either from your reverse
+proxy config or from something upstream of it (a base OS image default, a distro-provided
+hardening template — this is a known default on **DietPi**, see
+[MichaIng/DietPi#3675](https://github.com/MichaIng/DietPi/issues/3675)).
 
 Per the [Fetch/HTML living standard](https://fetch.spec.whatwg.org/#append-a-request-origin-header),
 browsers apply the *same* policy that governs the `Referer` header to the `Origin` header on
@@ -299,36 +343,34 @@ same-origin POST-navigation requests (e.g. submitting the login form) — `no-re
 the browser send a literal `Origin: null`, and Django's CSRF middleware then rejects it, since
 `null` can never be a trusted origin. This reproduces identically in current Firefox and
 Chromium (verified via packet capture) — it's specified browser behaviour, not a bug in one
-browser.
+browser. It's easy to miss because it only breaks form-based (non-GET) navigations — the
+login **page** itself, and any JSON/fetch-based API calls, are unaffected, so everything looks
+fine until you actually submit.
 
-This is easy to miss because:
-- It only breaks form-based (non-GET) navigations — the login **page** itself, and any
-  JSON/fetch-based API calls, are unaffected, so everything looks fine until you actually submit.
-- The `Referrer-Policy` your own vhost config sets (see the per-proxy examples above) does
-  not necessarily "win". If any earlier or global config (a base-image default, a
-  distro-provided hardening template, another server-level context — this is a known default
-  on **DietPi**, see [MichaIng/DietPi#3675](https://github.com/MichaIng/DietPi/issues/3675))
-  also sets this header, you can end up sending it *twice*, and simply re-setting it in your
-  own vhost does not reliably override the earlier value.
+**Apache** is the one proxy here where this reliably bites: a plain `Header set`/`Header
+always set` does not reliably override a `Referrer-Policy` already present from elsewhere in
+the merged config, because mod_headers keeps `Header set`/`Header always set` in two
+independent internal tables — a directive in one does not remove an entry in the other,
+regardless of vhost- vs server-context specificity. The Apache example above uses
+`Header onsuccess unset` + `Header always set` to rewrite reliably across that table split.
 
-**Fix, Apache** (verified): a plain `Header set`/`Header always set` does **not** reliably
-override a `Referrer-Policy` value already present from elsewhere in the merged config — use
-`Header edit`/`Header always edit` instead, which rewrites a matching existing value in place:
-```apache
-Header edit Referrer-Policy "no-referrer" "same-origin"
-Header always edit Referrer-Policy "no-referrer" "same-origin"
-```
+**Nginx and Caddy** were not actually vulnerable to this in their previous (single-value)
+form. Nginx's `add_header` inheritance is all-or-nothing per context — once a `location` block
+sets its own `add_header`, an inherited global default is dropped entirely, never sent.
+Caddy's `header_down` and an earlier/global `header` directive both end up in the response,
+but in our testing the proxy's own `header_down` value consistently arrived last, and per the
+Referrer Policy spec the last valid value wins (worth confirming on your own setup, since this
+depends on directive ordering that isn't necessarily guaranteed). The examples above now use
+the same [Nextcloud](https://github.com/nextcloud/server/pull/19002)-style split as Apache —
+`no-referrer` everywhere except the login page (`same-origin`) — for a consistent, more
+private default across all three proxies, not because it was required to avoid the bug.
 
-**Fix, Nginx** (untested, but Nginx has the analogous gotcha — `add_header` also does not
-remove/replace a header already set by the upstream/proxied response on its own): hide the
-upstream header first, then set your own:
-```nginx
-proxy_hide_header Referrer-Policy;
-add_header Referrer-Policy "same-origin" always;
-```
-
-**Fix, Caddy/Traefik:** not tested against this specific scenario — if you hit this on either,
-please report back so this section can be extended.
+**Traefik**: the example above sets no security headers at all, so whatever `Referrer-Policy`
+your app or an upstream layer sends passes through unchanged. If you add headers via
+`customResponseHeaders` and hit this, see the related open issue
+[traefik/traefik#2618](https://github.com/traefik/traefik/issues/2618) ("Security headers
+don't overwrite upstream headers") — the reported workaround is setting the header to an empty
+value first, then the real value in a second pass.
 
 To confirm this is your issue: check the *actual* outgoing response headers
 (`curl -I` against your public URL — look for `Referrer-Policy: no-referrer`, possibly
