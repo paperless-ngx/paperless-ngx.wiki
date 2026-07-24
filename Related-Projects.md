@@ -117,6 +117,9 @@ _List in alphabetical order_
  - [plasn](https://github.com/peterthepeter/plasn): <kbd>TypeScript</kbd> by [peterthepeter](https://github.com/[peterthepeter](https://github.com/peterthepeter))<br>
    Browser-based ASN label and separator sheet generator for Paperless-ngx.
 
+ - [Tagvico](https://github.com/arturict/tagvico-ai): <kbd>TypeScript/NodeJS</kbd> by [Artur](https://github.com/arturict)<br>
+   Self-hosted automation and companion for Paperless-ngx that classifies document metadata, supports archive search and chat, tracks document actions, and proposes controlled tag cleanup. Works with local Ollama and configured hosted or subscription-backed model providers.
+
 # Scripts
 _List in alphabetical order_
  - [Paperless ASN List Exporter](https://github.com/jimmy-ck/paperless-asn-list): <kbd>Python</kbd> by [Christopher](https://github.com/jimmy-ck)<br>
