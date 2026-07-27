@@ -321,13 +321,13 @@ Below is an example Traefik configuration you would add to the webserver contain
 
 # HAProxy
 
-Update these values in the HAProxy backend to increate the timeouts:
+Update these values in the HAProxy backend to increase the timeouts:
 
 ```
 backend bk_paperless.mydomain.com
     mode http
-    timeout server 1h
-    timeout tunnel 1h
+    `timeout server 1h`
+    `timeout tunnel 1h`
 ```
 
 # Troubleshooting
