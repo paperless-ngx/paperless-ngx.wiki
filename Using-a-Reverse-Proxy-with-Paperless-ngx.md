@@ -319,6 +319,16 @@ Below is an example Traefik configuration you would add to the webserver contain
       - "traefik.http.services.paperless.loadbalancer.server.port=8000"
 ```
 
+# HAProxy
+
+Update these values in the HAProxy backend to increate the timeouts:
+
+```
+backend bk_paperless.mydomain.com
+    mode http
+    timeout server 1h
+    timeout tunnel 1h
+```
 
 # Troubleshooting
 
