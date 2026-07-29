@@ -104,6 +104,9 @@ _List in alphabetical order_
  - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
    AI-powered document processing middleware for Paperless-ngx.
  Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
+ - [PaperlessBrain](https://github.com/Vailsen/paperless-brain) — Self-hosted AI layer for a
+  Paperless-ngx document archive. Streaming chat, kanban board, document dialogs and an
+  installable PWA, all NiceGUI — no JS build step, no separate frontend service. 
  - [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [icereed](https://github.com/icereed)<br>
    A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
  - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
