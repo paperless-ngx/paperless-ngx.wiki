@@ -106,8 +106,9 @@ _List in alphabetical order_
  Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
  - [PaperlessBrain](https://github.com/Vailsen/paperless-brain): <kbd>Python</kbd> by [Vailsen](https://github.com/Vailsen)<br>
   Local AI layer for your archive: a vision LLM reads every page, an agent searches and cites
-  your documents in chat, extracted deadlines land on a dashboard. Runs against Ollama;
-  Paperless handles users and permissions. Installable PWA. MIT, alpha.
+  your documents in chat, extracted deadlines land on a dashboard. Fully local on Ollama, or
+  any OpenAI/Anthropic-style API; Paperless handles users and permissions. Installable PWA.
+  MIT, alpha.
  - [paperless-gpt](https://github.com/icereed/paperless-gpt): <kbd>Go</kbd> by [icereed](https://github.com/icereed)<br>
    A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
  - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
