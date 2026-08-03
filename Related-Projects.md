@@ -149,3 +149,4 @@ _List in alphabetical order_
 - [Elestio](https://elest.io/open-source/paperless-ngx)
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
+- [Zenith](https://zenith.hosting/host/paperless-ngx)
