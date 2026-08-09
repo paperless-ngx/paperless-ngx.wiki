@@ -1,6 +1,7 @@
 - [Home](https://github.com/paperless-ngx/paperless-ngx/wiki)
 - Lists
     - [Related Projects](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects)
+    - [Parser Plugins](https://github.com/paperless-ngx/paperless-ngx/wiki/Parser-Plugins)
     - [Hardware & Software Scanner](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations)
 - Setup Help
     - [Reverse Proxies](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-a-Reverse-Proxy-with-Paperless-ngx)
@@ -9,10 +10,6 @@
 - Examples
     - [Pre Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
     - [Post Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
-- Parsers
-    - [German E-Rechnung parser - Requires version 3 or higher](https://github.com/bitbetterde/paperless-ngx-erechnung)
-    - [Docling for AI-ready documents](https://github.com/T-Eberle/paperless-docling-parser)
-    - [weasyprint instead of Gotenberg](https://github.com/camerono/paperless-weasyprint)
 - Troubleshooting
     - [Platform-Specific](https://github.com/paperless-ngx/paperless-ngx/wiki/Platform%E2%80%90Specific-Troubleshooting)
     - [Database](https://github.com/paperless-ngx/paperless-ngx/wiki/Database-Troubleshooting)
