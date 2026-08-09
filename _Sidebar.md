@@ -1,7 +1,6 @@
 - [Home](https://github.com/paperless-ngx/paperless-ngx/wiki)
 - Lists
-    - [Related Projects](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects)
-    - [Parser Plugins](https://github.com/paperless-ngx/paperless-ngx/wiki/Parser-Plugins)
+    - [Related Projects & Plugins](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects)
     - [Hardware & Software Scanners](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations)
 - Setup Help
     - [Reverse Proxies](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-a-Reverse-Proxy-with-Paperless-ngx)
