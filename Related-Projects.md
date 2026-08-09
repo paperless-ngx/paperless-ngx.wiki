@@ -150,3 +150,11 @@ _List in alphabetical order_
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
+
+# Parser Plugins for Paperless-ngx
+
+See the [docs](https://docs.paperless-ngx.com/advanced_usage/#parser-plugins) about installing custom parser plugins.
+
+* [German E-Rechnung parser](https://github.com/bitbetterde/paperless-ngx-erechnung)
+* [Docling parser](https://github.com/T-Eberle/paperless-docling-parser)
+* [weasyprint parser](https://github.com/camerono/paperless-weasyprint)
