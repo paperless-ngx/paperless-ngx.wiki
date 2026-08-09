@@ -6,7 +6,7 @@ If you're one of them, please reach out and we can add your project to the list 
 
 <br>
 
-[Mobile & Desktop Apps](#mobile--desktop-apps) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-Ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers) | [Parser Plugins](#parser-plugins)
+[Mobile & Desktop Apps](#mobile--desktop-apps) | [Parser Plugins](#parser-plugins) | [API Clients](#api-clients) | [Monitoring](#monitoring) | [Add-Ons](#add-ons) | [Scripts](#scripts) | [Hosting Providers](#hosting-providers)
 
 <br>
 
@@ -68,6 +68,14 @@ _List in alphabetical order_
     macOS app that uses the Paperless-ngx API to manage your document scans.
 
 </details>
+
+# Parser Plugins
+
+See the [docs](https://docs.paperless-ngx.com/advanced_usage/#parser-plugins) about installing custom parser plugins.
+
+* [German E-Rechnung parser](https://github.com/bitbetterde/paperless-ngx-erechnung)
+* [Docling parser](https://github.com/T-Eberle/paperless-docling-parser)
+* [weasyprint parser](https://github.com/camerono/paperless-weasyprint)
 
 # API Clients
 _List in alphabetical order_
@@ -150,11 +158,3 @@ _List in alphabetical order_
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
-
-# Parser Plugins
-
-See the [docs](https://docs.paperless-ngx.com/advanced_usage/#parser-plugins) about installing custom parser plugins.
-
-* [German E-Rechnung parser](https://github.com/bitbetterde/paperless-ngx-erechnung)
-* [Docling parser](https://github.com/T-Eberle/paperless-docling-parser)
-* [weasyprint parser](https://github.com/camerono/paperless-weasyprint)
