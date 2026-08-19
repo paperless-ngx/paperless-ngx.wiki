@@ -59,7 +59,7 @@ This page is here to help you find one that works right for you based on recomme
 | Epson | [WF-4833](https://epson.com/For-Work/Printers/Inkjet/WorkForce-Pro-WF-4833-All-in-One-Printer/p/C11CJ05202) | ✓ |   | ✓ | ✓ |   |   |   | [Silycr](https://github.com/silycr)
 | Epson | [WP-4595](https://www.epson.co.uk/en_GB/support/sc/epson-wp-4595dnf/s/s1064) | ✓ |   |   | ✓ | ✓ |   |   | [RunnerLexico](https://github.com/RunnerLexico)
 | Epson | [WF-7840](https://epson.com/For-Work/Printers/Inkjet/WorkForce-Pro-WF-7840-Wireless-Wide-format-All-in-One-Printer/p/C11CH67201) | ✓ |   | ✓ | ✓ |   |   |   | [Silycr](https://github.com/silycr)
-| Fujitsu | [ix500](http://www.fujitsu.com/us/products/computing/peripheral/scanners/scansnap/ix500/) | ✓ |   |   |   |   |   |   | [eonist](https://github.com/eonist)
+| Fujitsu | [ix500](https://www.pfu.ricoh.com/global/scanners/scansnap/ix500/) | ✓ |   |   |   |   |   |   | [eonist](https://github.com/eonist)
 | Fujitsu | [N1800](https://www.pfu.ricoh.com/global/scanners/fi/discontinued/n1800/) | ✓ |   |   | ✓ | ✓ |   |   | [thiemo](https://github.com/thiemo)
 | Fujitsu | [N7100](https://www.pfu.ricoh.com/global/scanners/fi/discontinued/n7100/) | ✓ |   |   | ✓ | ✓ |   |   | [thiemo](https://github.com/thiemo)
 | Fujitsu | [S1300i](https://www.fujitsu.com/global/products/computing/peripheral/scanners/soho/s1300i/) |  |   |   |  |   |   |   | USB only, see [Discussion](https://github.com/paperless-ngx/paperless-ngx/discussions/12113#discussioncomment-15852423)
