@@ -123,6 +123,8 @@ _List in alphabetical order_
    A tool designed to generate accurate and meaningful document titles and tags for Paperless-ngx using Large Language Models (LLMs).
  - [paperless-llm-workflows](https://github.com/ju6ge/paperless-llm-workflows): <kbd>Rust</kbd> by [Felix Richter](https://github.com/ju6ge)<br>
    An extension to `paperless-ngx` enabling local language model based workflow automation.
+- [paperless-local-ai](https://github.com/lucaperl/paperless-local-ai): <kbd>Python</kbd> by [lucaperl](https://github.com/lucaperl)<br>
+  CPU-first OCR and metadata automation for Paperless-ngx, designed for low-power CPU-only hardware. Uses selective PaddleOCR and Ollama to assign title, document type, date, tags and an existing correspondent in one structured LLM request, rather than providing a full AI/RAG suite.
  - [paperless-mcp](https://github.com/nloui/paperless-mcp): <kbd>JavaScript/NodeJS</kbd> by [Nick Loui](https://github.com/nloui)<br>
    Allows for interacting with Paperless-ngx using AI clients, such as Claude Desktop, through MCP (Model Context Protocol).
  - [paperless-mcp (TypeScript fork)](https://github.com/baruchiro/paperless-mcp): <kbd>TypeScript/NodeJS</kbd> by [Baruch Odem](https://github.com/baruchiro)<br>
