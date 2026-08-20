@@ -86,6 +86,43 @@ Some have found adding the P3P header (`add_header P3P 'CP=""';` see [#817](http
 
 Also make sure to enable `Websocket Support` in nginx, see https://github.com/paperless-ngx/paperless-ngx/discussions/10762#discussioncomment-14299568.
 
+## Client IP logging and `PAPERLESS_TRUSTED_PROXIES`
+
+Setting
+[`PAPERLESS_TRUSTED_PROXIES`](https://docs.paperless-ngx.com/configuration/#PAPERLESS_TRUSTED_PROXIES)
+(e.g. for fail2ban) with the config above results in `Unable to determine IP address` in the
+logs. Paperless uses [python-ipware](https://github.com/un33k/python-ipware), which requires
+the trusted proxy's IP to be the last entry of the `X-Forwarded-For` header itself but
+`$proxy_add_x_forwarded_for` only appends the client's IP, never nginx's own.
+
+To fix this, append a fixed IP to the header and use the same value in the environment
+(ipware only compares the two, so any valid IP works):
+
+```nginx
+proxy_set_header X-Forwarded-For "$proxy_add_x_forwarded_for, 127.0.0.1";
+```
+
+```
+PAPERLESS_TRUSTED_PROXIES=127.0.0.1
+```
+
+One side effect of this is that `PAPERLESS_TRUSTED_PROXIES` also defaults
+[`PAPERLESS_ALLAUTH_TRUSTED_PROXY_COUNT`](https://docs.paperless-ngx.com/configuration/#PAPERLESS_ALLAUTH_TRUSTED_PROXY_COUNT)
+to the number of listed proxies (here 1), and allauth takes the client IP from that position
+counted from the right of `X-Forwarded-For`. With the extra entry appended above, allauth now
+resolves every client to `127.0.0.1`, so its per-IP login rate limiting collapses into a
+single shared bucket. Since the config above already sets `X-Real-IP`, the simplest fix is to
+have allauth use that header instead:
+
+```
+PAPERLESS_ALLAUTH_TRUSTED_CLIENT_IP_HEADER=X-Real-IP
+```
+
+(Alternatively, set `PAPERLESS_ALLAUTH_TRUSTED_PROXY_COUNT=2` to account for the appended
+entry.)
+
+See also: [#3854](https://github.com/paperless-ngx/paperless-ngx/discussions/3854).
+
 # Nginx Proxy Manager (NPM)
 In NPM create a new proxy host and enable websockets support. You may also want to choose to "Force SSL".
 
