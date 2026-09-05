@@ -34,6 +34,7 @@ This page is here to help you find one that works right for you based on recomme
 | Brother | [MFC-L2900DW](https://www.brother-usa.com/products/mfcl2900dw) | ✓ |   |   | ✓ |   |   |   | [tousheroux](https://github.com/tousheroux)
 | Brother | [MFC-L2960DW](https://store.brother.co.uk/devices/laser/mfc/mfcl2960dw) | ✓ |   |   | ✓ | ✓ |   |   | [Jacob-JA-Shanks](https://github.com/Jacob-JA-Shanks)
 | Brother | [MFC-L3740CDW](https://www.brother-usa.com/products/mfcl3740cdw) | ✓ |   |   | ✓ | ✓ |   |   | [essys](https://github.com/essys)
+| Brother | [MFC-L3750CDW](https://www.brother.de/support/mfcl3750cdw) | ✓ |   |   | ✓ | ✓ |   |   | [REOLDEV](https://github.com/REOLDEV)
 | Brother | [MFC-L5850DW](https://www.brother-usa.com/products/mfcl5850dw) | ✓ |   |   |   | ✓ |   |   | [holzhannes](https://github.com/holzhannes)
 | Brother | [MFC-L8690CDW](https://www.brother.de/support/mfc-l8690cdw)| ✓ |   |   | ✓ |   |   |   | [toertsche](https://github.com/toertsche)
 | Brother | [MFC-5890CN](https://www.brother-usa.com/products/mfc5890cn) | ✓ |   |   |   | ✓ |   |   | [huettenwirt](https://github.com/huettenwirt)
