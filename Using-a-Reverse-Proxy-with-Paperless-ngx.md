@@ -246,6 +246,10 @@ Below is a simple example Caddy configuration running on same host
     reverse_proxy @login http://localhost:8000 {
         header_down Referrer-Policy "same-origin"
     }
+    @signup path /accounts/signup/
+    reverse_proxy @signup http://localhost:8000 {
+        header_down Referrer-Policy "same-origin"
+    }
     reverse_proxy http://localhost:8000 {
         header_down Referrer-Policy "no-referrer"
     }
