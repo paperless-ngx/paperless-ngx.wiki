@@ -87,6 +87,8 @@ _List in alphabetical order_
    Toolkit for writing consumption hooks, includes a REST API client.
  - [Paperless Export API](https://github.com/McTristan/ExportPaperless): <kbd>C#</kbd> by [Sandro Lange](https://github.com/McTristan/)<br>
    A .NET 8 based Web API to access the Paperless-ngx API and export documents and metadata into a .zip-file containing an Excel file with all the metadata and the corresponding .pdf files.
+ - [paperless-export](https://github.com/Ildana-ai/paperless-export): <kbd>Python</kbd> by [Ildana](https://github.com/Ildana-ai)<br>
+   Exports a filtered document list or a saved view to CSV, XLSX, JSON or JSONL with custom fields as columns, and fails unless its row count matches the API's own count. Read-only CLI, optional local browser form, optional PDF pack beside the sheet.
  - [Paperless-ngx CLI](https://github.com/marcelbrueckner/paperless-ngx-cli): <kbd>Python</kbd> by [Marcel Brückner](https://github.com/marcelbrueckner)<br>
    A command-line interface for Paperless-ngx.
  - [Paperless-ngx Document Data Exporter (dde)](https://github.com/dast5022/paperless-dde): <kbd>VBA</kbd> by [dast5022](https://github.com/dast5022/)<br>
