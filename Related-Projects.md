@@ -37,6 +37,8 @@ _List in alphabetical order_
    Free, feature-rich app, that supports scanning directly into Paperless-ngx.
  - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
    Native app for interacting with a Paperless-ngx installation to manage documents.
+ - [ScanToPaperless](https://github.com/garo/scantopaperless): <kbd>[Android](https://github.com/garo/scantopaperless/releases/tag/v0.0.3)</kbd> by [Juho Mäkinen](https://github.com/garo)<br>
+   Simply uses Androids native document scanner and uploads via API. Barebone user interface but simply elegant scanning.
 
 See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
