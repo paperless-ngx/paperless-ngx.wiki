@@ -98,6 +98,7 @@ Apps specifically for scanning are recommended.
 | [QuickScan](https://www.quickscanapp.com) | [iOS](https://apps.apple.com/app/quickscan-scanner-text-ocr/id1513790291) |   |   | ✓ |   | ✓ | ✓ |   | [holzhannes](https://github.com/holzhannes) |
 | Scanly | [iOS](https://apps.apple.com/app/scanly-pdf-scanner/id6744536164) |   |   |   |   |   | ✓ |   | [adamgolczak](https://github.com/adamgolczak) |
 | [Swift Paperless](https://github.com/paulgessinger/swift-paperless) | [iOS](https://apps.apple.com/app/swift-paperless/id6448698521) |   |   |   |   |   | ✓ | ✓ | [benonymity](https://github.com/benonymity) |
+| [ScanToPaperless](https://github.com/garo/scantopaperless) | [Android](https://github.com/garo/scantopaperless/releases/tag/v0.0.3) |   |   |   |   |   | ✓ |   | [fschn90](https://github.com/fschn90) |
 
 On **Android**, you can use these applications in combination with one of the [Paperless-ngx compatible apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Related-Projects#mobile--desktop-apps) to “Share” the documents produced by these scanner apps with Paperless.
 
