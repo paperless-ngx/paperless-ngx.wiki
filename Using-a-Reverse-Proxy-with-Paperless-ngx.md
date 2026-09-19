@@ -20,7 +20,7 @@ http {
         # same-origin so Django's CSRF check gets a real Origin header instead of "null"
         # on the login POST (see Troubleshooting below). proxy_hide_header clears any
         # Referrer-Policy already set upstream/elsewhere before add_header sets your own.
-        location = /accounts/login/ {
+        location ~ ^/accounts/(signup|login)/ {
 
             proxy_pass http://localhost:8000;
 
