@@ -166,6 +166,7 @@ _List in alphabetical order_
 - [Cloudron](https://www.cloudron.io/store/com.paperlessng.cloudronapp.html)
 - [DigitizerSpace](https://www.digitizerspace.com/solutions/paperless)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
+- [Hostim.dev](https://hostim.dev/docs/templates/paperless-ngx/)
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
