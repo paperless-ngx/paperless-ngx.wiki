@@ -139,7 +139,7 @@ _List in alphabetical order_
  - [paperless-nextcloud-sync](https://github.com/Flo-R1der/paperless-nextcloud-sync): <kbd>bash</kbd> by [Florian Frei](https://github.com/Flo-R1der)<br>
    Real-time synchronization from Paperless-ngx to Nextcloud (or any other WebDAV location, like ownCloud or OpenCloud).
  - [PaperTree](https://github.com/sommer79/papertree): <kbd>Python</kbd> <kbd>JavaScript</kbd> by [Sascha Sommer](https://github.com/sommer79)<br>
-   A folder tree on top of Paperless: nested views whose filters inherit downwards, subfolders that build themselves from the values in your documents (year, correspondent, tag, custom field), and aggregation across subfolders for the OR queries a single API request cannot express. Own document list, tile view and PDF viewer. Strictly read-only and holds no token of its own — it passes the Paperless session cookie through, so permissions stay with Paperless. German UI.
+   A read-only folder tree over Paperless-ngx: nested views with inherited filters, subfolders that build themselves from your documents' values, and OR across subfolders the API cannot express alone. Own list, tile view and PDF viewer. Five languages, taken from your Paperless settings. No token of its own — it passes your session cookie through.
  - [plasn](https://github.com/peterthepeter/plasn): <kbd>TypeScript</kbd> by [peterthepeter](https://github.com/[peterthepeter](https://github.com/peterthepeter))<br>
    Browser-based ASN label and separator sheet generator for Paperless-ngx.
 
