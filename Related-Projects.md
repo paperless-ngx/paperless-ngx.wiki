@@ -84,6 +84,7 @@ See the [docs](https://docs.paperless-ngx.com/advanced_usage/#parser-plugins) ab
 * [weasyprint parser](https://github.com/camerono/paperless-weasyprint)
 * [Alternative e-mail parser](https://github.com/toweosp/paperlessngx-mail-parser) for including mail attachments in preview/archive pdf
 * [MJP-Parser](https://github.com/toweosp/paperlessngx-mjp-parser) for zip files from german ["Mein Justizpostfach"](https://mjp.justiz.de/)
+* [paperless-epub-parser](https://github.com/guan-tends/paperless-epub-parser)
 
 # API Clients
 _List in alphabetical order_
