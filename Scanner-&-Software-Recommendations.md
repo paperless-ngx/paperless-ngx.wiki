@@ -44,6 +44,7 @@ This page is here to help you find one that works right for you based on recomme
 | Brother | [MFC-9340CDW](https://www.brother.co.uk/printers/laser-printers/mfc9140cdn) | ✓ |   |   |   |   |   |   | [BBooDad](https://github.com/BBooDad)
 | Brother | [DCP-L3510CDW](https://www.brother.co.uk/printers/laser-printers/dcp-l3510cdw) | ✓ |   |   | ✓ | ✓ |   |   | [puralpha](https://github.com/puralpha)
 | Brother | [DCP-9020CDW](https://store.brother.de/catalogs/brothergermany/geraete/laser/dcp/dcp9020cdw) | ✓ |   |   | ✓ | ✓ |   |   | [silaskreuze2008](https://github.com/silaskreuze2008)
+| Canon | [DR-S250N](https://www.canon.de/business/products/scanners/document-scanners/imageformula-dr-s250n/) | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | [an3k](https://github.com/an3k)<br>also supports FTPS (explicit & implicit) and comes with "on machine OCR"
 | Canon | [Maxify MB 2750](https://www.canon-europe.com/printers/inkjet/maxify/maxify_mb2750_series/specifications) |   |   |   | ✓<sub>[[2]](#fnote2)</sub> | ✓ |   |   | [renepusch](https://github.com/renepusch)
 | Canon | [Maxify MB 5350](https://www.canon.de/printers/inkjet/maxify/maxify_mb5350/specification.html) |   |   |   | ✓<sub>[[2]](#fnote2)</sub> | ✓ |   |   | [eingemaischt](https://github.com/eingemaischt)
 | Canon | [Maxify MB 5150](https://www.canon.co.uk/printers/inkjet/maxify/maxify_mb5150_series/) |   |   |   | ✓<sub>[[2]](#fnote2)[[3]](#fnote3)</sub> | ✓ |   |   | [mhelff](https://github.com/mhelff)
