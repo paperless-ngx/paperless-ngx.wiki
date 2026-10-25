@@ -1,4 +1,4 @@
-[Nginx](#nginx) | [Nginx Proxy Manager](#nginx-proxy-manager-npm) | [Apache](#apache) | [Caddy](#caddy) | [Traefik](#traefik) 
+[Nginx](#nginx) | [Nginx Proxy Manager](#nginx-proxy-manager-npm) | [Apache](#apache) | [Caddy](#caddy) | [Traefik](#traefik) | [Troubleshooting](#troubleshooting)
 
 If you want to expose paperless to the internet, ensure you place it behind a reverse proxy with SSL enabled. This also requires setting the [PAPERLESS_URL](https://docs.paperless-ngx.com/configuration/#PAPERLESS_URL) value correctly.
 
@@ -432,3 +432,47 @@ for `Origin: null` on the failing POST to `/accounts/login/`.
 (See also: [#5684](https://github.com/paperless-ngx/paperless-ngx/discussions/5684),
 [#10177](https://github.com/paperless-ngx/paperless-ngx/discussions/10177) — same symptom,
 this is the underlying mechanism.)
+
+## Paperless Mobile App ERROR 401 while trying to access API endpoint with Reverse Proxy and Forward auth
+### Cause
+Mobile apps authenticate via the REST endpoint `POST /api/token/` using username and
+password or API Token. A `forward_auth` proxy (Authelia, Authentik, …) intercepts this request before
+it reaches Paperless – the app receives a ERROR or STATUS 401 **from the proxy**, not from Paperless itself.
+
+Browser-based logins work because the proxy sets the user header (`Remote-User`) and
+Paperless accepts it via `PAPERLESS_ENABLE_HTTP_REMOTE_USER=true`. Mobile apps do not use
+this mechanism – they need direct API access.
+
+### Solution
+
+**Exclude** the `/api/` path from the proxy's authentication.
+Security is then handled by the **Paperless API token** itself.
+
+#### Caddy Example with Forward auth and Authelia
+> ⚠️ **Security note:** The API is now reachable without proxy authentication.
+> Make sure the server is not exposed to the open internet
+> (e.g. VPN only, firewall whitelist, or IP restriction).
+
+##### Paperless Environment Variables
+```
+PAPERLESS_URL=https://paperless.example.com
+PAPERLESS_ENABLE_HTTP_REMOTE_USER=true
+PAPERLESS_HTTP_REMOTE_USER_HEADER_NAME=Remote-User
+```
+
+```yaml
+paperless.domain.tld {
+    # API: NO auth (direct pass-through) - Security WARNING
+    handle /api/* {
+        reverse_proxy paperless:8000
+    }
+
+    # Everything else: WITH Authelia auth
+    handle * {
+        forward_auth authelia:9091 {
+            uri /api/verify?rd=https://paperless.example.com/
+            copy_headers Remote-User Remote-Groups Remote-Name Remote-Email
+        }
+        reverse_proxy paperless:8000
+    }
+}
