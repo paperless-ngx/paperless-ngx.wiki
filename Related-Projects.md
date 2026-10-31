@@ -41,6 +41,9 @@ _List in alphabetical order_
    Native app for interacting with a Paperless-ngx installation to manage documents.
  - [ScanToPaperless](https://github.com/garo/scantopaperless): <kbd>[Android](https://github.com/garo/scantopaperless/releases/tag/v0.0.3)</kbd> by [Juho Mäkinen](https://github.com/garo)<br>
    Simply uses Androids native document scanner and uploads via API. Barebone user interface but simply elegant scanning.
+ - [Waraq](https://github.com/mhakmi/waraq): <kbd>Android</kbd> by [Mohammed Hakmi](https://github.com/mhakmi)<br>
+   Open-source (MIT) client for Paperless-ngx 3.0 and newer. Scan with Google's document scanner, upload in the background, clear your inbox, search, and edit documents. In closed testing on [Google Play](https://play.google.com/apps/testing/dev.mhakmi.waraq).
+
 
 See also the Wiki page about recommended [mobile scanner apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#mobile-phone-software).
 
