@@ -180,4 +180,5 @@ _List in alphabetical order_
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Pethost](https://console.pethost.dev/?template=paperless-ngx)
+- [podway](https://podway.io/start?app=paperless-ngx&ref=docs-paperless-ngx)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
