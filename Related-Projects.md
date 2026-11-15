@@ -117,6 +117,8 @@ _List in alphabetical order_
 
 # Add-Ons
 _List in alphabetical order_
+ - [ix500-netscan](https://github.com/dasmaddin/ix500-netscan): <kbd>Python</kbd> by [dasmaddin](https://github.com/dasmaddin)<br>
+   Lets a ScanSnap iX500 scan over Wi-Fi straight into the consume folder, without ScanSnap Cloud or ScanSnap Home. Runs in Docker on Linux: press the scan button and one PDF per batch appears in the folder.
  - [notionless](https://github.com/Script-hpp/notionless): <kbd>Rust</kbd> by [Script-hpp](https://github.com/Script-hpp)<br>
    One-way sync from a Notion database into Paperless-ngx as Markdown documents, diffed by content hash rather than timestamps.
  - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
