@@ -178,6 +178,7 @@ _List in alphabetical order_
 - [DigitizerSpace](https://www.digitizerspace.com/solutions/paperless)
 - [Elestio](https://elest.io/open-source/paperless-ngx)
 - [Hostim.dev](https://hostim.dev/docs/templates/paperless-ngx/)
+- [Hostinger](https://www.hostg.xyz/aff_c?offer_id=815&aff_id=243456&url_id=6814)
 - [JinBuilds](https://jinbuilds.de/hosting/paperless-ngx/)
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
