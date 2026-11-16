@@ -7,6 +7,7 @@
     - [Security Tools](https://github.com/paperless-ngx/paperless-ngx/wiki/Using-Security-Tools-with-Paperless-ngx)
     - [Email OAuth Apps](https://github.com/paperless-ngx/paperless-ngx/wiki/Email-OAuth-App-Setup)
     - [AI Model Recommendations](https://github.com/paperless-ngx/paperless-ngx/wiki/AI-Model-Recommendations)
+    - [Multiple paperless instances](https://github.com/paperless-ngx/paperless-ngx/wiki/Multiple-paperless-instances)
 - Examples
     - [Pre Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Pre-Consume-Script-Examples)
     - [Post Consume Scripts](https://github.com/paperless-ngx/paperless-ngx/wiki/Post-Consume-Script-Examples)
