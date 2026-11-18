@@ -185,3 +185,4 @@ _List in alphabetical order_
 - [Pethost](https://console.pethost.dev/?template=paperless-ngx)
 - [podway](https://podway.io/start?app=paperless-ngx&ref=docs-paperless-ngx)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
+- [PikaPods](https://www.pikapods.com/apps/paperless-ngx)
