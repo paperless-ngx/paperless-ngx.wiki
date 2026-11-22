@@ -35,7 +35,7 @@ _List in alphabetical order_
    A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
  - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
    A modern unofficial client for Paperless-ngx (API v9).
- - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolid.be/)<br>
+ - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolidapps.com/)<br>
    Free, feature-rich app, that supports scanning directly into Paperless-ngx.
  - [Swift Paperless](https://github.com/paulgessinger/swift-paperless): <kbd>iOS/iPadOS</kbd> by [Paul Gessinger](https://github.com/paulgessinger)<br>
    Native app for interacting with a Paperless-ngx installation to manage documents.
