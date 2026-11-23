@@ -119,6 +119,8 @@ _List in alphabetical order_
 _List in alphabetical order_
  - [ix500-netscan](https://github.com/dasmaddin/ix500-netscan): <kbd>Python</kbd> by [dasmaddin](https://github.com/dasmaddin)<br>
    Lets a ScanSnap iX500 scan over Wi-Fi straight into the consume folder, without ScanSnap Cloud or ScanSnap Home. Runs in Docker on Linux: press the scan button and one PDF per batch appears in the folder.
+ - [mcp-server-paperless](https://github.com/gardenbaum/mcp-server-paperless): <kbd>Python</kbd> by [gardenbaum](https://github.com/gardenbaum)<br>
+   MCP (Model Context Protocol) server for Paperless-ngx 3.x. AI clients such as Claude, Cursor or VS Code can find, read, file and upload documents by name and run saved views. Read-only mode, and confirmation before anything is deleted or shared.
  - [notionless](https://github.com/Script-hpp/notionless): <kbd>Rust</kbd> by [Script-hpp](https://github.com/Script-hpp)<br>
    One-way sync from a Notion database into Paperless-ngx as Markdown documents, diffed by content hash rather than timestamps.
  - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
