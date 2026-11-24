@@ -186,5 +186,6 @@ _List in alphabetical order_
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Pethost](https://console.pethost.dev/?template=paperless-ngx)
 - [podway](https://podway.io/start?app=paperless-ngx&ref=docs-paperless-ngx)
+- [Selfhost.dev](https://selfhost.dev/deploy/paperless/?utm_source=paperless-ngx&utm_medium=wiki&utm_campaign=oss_partnerships)
 - [Zenith](https://zenith.hosting/host/paperless-ngx)
 - [PikaPods](https://www.pikapods.com/apps/paperless-ngx)
