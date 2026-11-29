@@ -123,6 +123,8 @@ _List in alphabetical order_
    MCP (Model Context Protocol) server for Paperless-ngx 3.x. AI clients such as Claude, Cursor or VS Code can find, read, file and upload documents by name and run saved views. Read-only mode, and confirmation before anything is deleted or shared.
  - [notionless](https://github.com/Script-hpp/notionless): <kbd>Rust</kbd> by [Script-hpp](https://github.com/Script-hpp)<br>
    One-way sync from a Notion database into Paperless-ngx as Markdown documents, diffed by content hash rather than timestamps.
+ - [PaperCortex](https://github.com/renefichtmueller/PaperCortex): <kbd>TypeScript</kbd> by [René Fichtmüller](https://github.com/renefichtmueller)<br>
+   Search a Paperless-ngx archive by meaning with local Ollama embeddings, extract receipt data, and export bookings in DATEV or CSV format. Includes a web interface and an MCP server.
  - [Paperless Mailservice](https://github.com/carlosz1986/paperless-mailservice): <kbd>Go</kbd> by [carlosz1986](https://github.com/carlosz1986)<br>
    Sends custom tagged documents to one or more defined email addresses (different rulesets possible).
  - [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot): <kbd>Python</kbd> by [Sergio Fernández](https://github.com/GeiserX)<br>
