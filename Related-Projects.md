@@ -51,6 +51,8 @@ _List in alphabetical order_
    Yet another native iOS app for Paperless-ngx (supporting forward-auth like Authelia or Authentik).
  - [Paperparrot](https://github.com/LeoKlaus/Paperparrot): <kbd>macOS/iOS/iPadOS</kbd> by [Leo Wehrfritz](https://github.com/LeoKlaus)<br>
    A native Swift/SwiftUI client. Works offline and supports network scanners.
+ - [Scanicle](https://scanicle.com/docs/paperless.html): <kbd>Web (PWA)</kbd> by [Scanicle](https://scanicle.com/)<br>
+   Free document scanner that runs in the browser on phones and computers. Sends the PDF from your browser straight to your own Paperless-ngx; nothing is uploaded anywhere else.
 
 ### Desktop
 _List in alphabetical order_
