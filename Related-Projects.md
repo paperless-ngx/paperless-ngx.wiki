@@ -29,10 +29,8 @@ _List in alphabetical order_
    Document scanner app for Paperless-ngx.
  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
    A modern, feature rich app for Paperless-ngx.
- - [Paperless NGX Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>[Android](https://f-droid.org/de/packages/net.gmartin.paperlessngx_uploader/)</kbd> by [Germán Martín](https://github.com/gmag11)<br>
+ - [Paperless NGX Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>[Android]</kbd> by [Germán Martín](https://github.com/gmag11)<br>
    Share any files from your application with Paperless-ngx. Very simple, but works with all mobile scanning apps that allow you to share scanned documents.
- - [Paperless Uploader](https://github.com/gmag11/Paperless_ngx_uploader): <kbd>Android</kbd> by: [Germán Martín](https://github.com/gmag11)<br>
-   A simple Android app to upload documents to a Paperless-ngx server using the native share intent.
  - [PaperNext](https://beta.rebtsoft.com/api/apps/papernext): <kbd>Android</kbd> <kbd>iOS</kbd> by [Rebtsoft (Björn Ternes)](https://github.com/ternes3)<br>
    A modern unofficial client for Paperless-ngx (API v9).
  - [QuickScan](https://www.quickscanapp.com): <kbd>iOS</kbd> by [iSolid apps](https://isolidapps.com/)<br>
