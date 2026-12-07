@@ -184,6 +184,7 @@ _List in alphabetical order_
 - [Hostim.dev](https://hostim.dev/docs/templates/paperless-ngx/)
 - [Hostinger](https://www.hostg.xyz/aff_c?offer_id=815&aff_id=243456&url_id=6814)
 - [JinBuilds](https://jinbuilds.de/hosting/paperless-ngx/)
+- [NUXOA](https://nuxoa.de/paperless-ngx-server)
 - [Paperless-home](https://paperless-home.com)
 - [Paperless-Hosting.de](https://paperless-hosting.de)
 - [Pethost](https://console.pethost.dev/?template=paperless-ngx)
