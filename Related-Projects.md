@@ -58,6 +58,9 @@ _List in alphabetical order_
 _List in alphabetical order_
  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
    Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
+  - [Paperless Desk](https://github.com/Walfrosch92/Paperless-Desk): <kbd>Dart</kbd> <kbd>Flutter</kbd> by
+  [Walfrosch92](https://github.com/Walfrosch92)<br>Desktop client for Paperless-ngx (Windows & macOS) – search,
+  view, edit, upload, scan, AI chat, inbox mode, offline reading and administration.
  - [Paperless-Scannner](https://github.com/nfons/Paperless-Scanner): <kbd>Python</kbd> by: [nfons](https://github.com/nfons)<br>
    Scan client that scans from your scanner and uploads directly to your Paperless-ngx instance.
  - [Scan to Paperless](https://github.com/sbrunner/scan-to-paperless): <kbd>Python</kbd> by [Stéphane Brunner](https://github.com/sbrunner)<br>
