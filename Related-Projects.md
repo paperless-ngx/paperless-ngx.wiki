@@ -93,6 +93,7 @@ See the [docs](https://docs.paperless-ngx.com/advanced_usage/#parser-plugins) ab
 * [Alternative e-mail parser](https://github.com/toweosp/paperlessngx-mail-parser) for including mail attachments in preview/archive pdf
 * [MJP-Parser](https://github.com/toweosp/paperlessngx-mjp-parser) for zip files from german ["Mein Justizpostfach"](https://mjp.justiz.de/)
 * [EPUB parser](https://github.com/guan-tends/paperless-epub-parser) for `.epub` books, making their text full-text searchable
+* [Nace NDI parser](https://github.com/nace-ai/paperless-ngx-nace) for scans, Word, PowerPoint, Excel, HTML and email, read by Nace's hosted document API (cloud, billed per page)
 
 # API Clients
 _List in alphabetical order_
