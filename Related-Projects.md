@@ -138,6 +138,7 @@ _List in alphabetical order_
  - [Paperless-AIssist](https://github.com/nyxtron/paperless-aissist): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [nyxtron](https://github.com/nyxtron)<br>
    AI-powered document processing middleware for Paperless-ngx.
  Tag a document with `ai-process` and it gets automatically classified, titled, tagged, and enriched with custom fields. Works with [Ollama](https://ollama.ai/) (local), [OpenAI](https://openai.com/), and [Grok (xAI)](https://x.ai/).
+- [paperless-beleg-ocr](https://github.com/klaracase/paperless-beleg-ocr): <kbd>Python</kbd> <kbd>Docker</kbd> by [klaracase](https://github.com/klaracase)<br>100% offline German and EU accounting OCR add-on for Paperless-ngx powered by `klaracase/beleg-ocr-0.8b` (Apache-2.0, 711 MiB, CPU-only via `llama-server`). Drop-in GHCR Docker Compose override (`PAPERLESS_POST_CONSUME_SCRIPT` with zero `pip install` inside Paperless, plus backfill CLI) that extracts invoices, Sparkasse S/H bank statements, hospitality receipts, and payroll slips into native dates, correspondents, custom fields, verification tags, and structured notes.
  - [PaperlessBrain](https://github.com/Vailsen/paperless-brain): <kbd>Python</kbd> by [Vailsen](https://github.com/Vailsen)<br>
   Local AI layer for your archive: a vision LLM reads every page, an agent searches and cites
   your documents in chat, extracted deadlines land on a dashboard. Fully local on Ollama, or
