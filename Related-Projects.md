@@ -23,8 +23,7 @@ _List in alphabetical order_
    Native iOS client for Paperless-ngx
 - [Paperiton](https://fravaccaro.com/paperiton/): <kbd>Sailfish OS</kbd> by fravaccaro<br>
    Native client for Paperless-ngx. It supports search, tags, correspondents and saved views. It can upload files from the device or the camera.
-- [Paperless 24](https://apps.apple.com/de/app/paperless-24/idDEINE_ID): <kbd>iOS</kbd> by [Thomas](https://github.com/DEIN_HANDLE)<br>
-  Native client for Paperless-ngx
+- [Paperless 24](https://apps.apple.com/app/id6770317210): <kbd>iOS/iPadOS</kbd> by [Thomas Dillmann](https://dillwerk.de/apps/paperless24/)<br>  Native client for Paperless-ngx
  - [Paperless Document Scanner](https://apps.apple.com/us/app/paperless-document-scanner/id6752807454): <kbd>iOS</kbd> by [Dennis App Development](https://dennisappdevelopment.nl/)<br>
    Document scanner app for Paperless-ngx.
  - [Paperless Mobile](https://github.com/astubenbord/paperless-mobile): <kbd>Android</kbd> by [Anton Stubenbord](https://github.com/astubenbord)<br>
