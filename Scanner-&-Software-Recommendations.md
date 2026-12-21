@@ -68,7 +68,7 @@ This page is here to help you find one that works right for you based on recomme
 | HP | [MFP M277 dw](https://support.hp.com/us-en/drivers/selfservice/hp-color-laserjet-mfp-m277-series/7089945/model/7089949) | |   |   | ✓ | ✓ |   |   | [glassbox_sco](https://github.com/glassbox_sco)
 | Kyocera | [ECOSYS m6526cdn](https://www.kyoceradocumentsolutions.de/de/support/downloads.name-L2RlL2RlL21mcC9FQ09TWVNNNjUyNkNETg==.html) | ✓ | | | ✓ | ✓ |   |   | [randrej](https://github.com/randrej) |
 | Lexmark | [MB2442adwe](https://www.lexmark.com/en_us/printer/11844/Lexmark-MB2442adwe) | ✓ |   |   | ✓ | ✓  |   |   | [tooomm](https://github.com/tooomm)
-| PFU Limited (Ricoh) / Fujitsu | [ScanSnap iX1600](https://www.pfu-us.ricoh.com/scanners/scansnap/iX1600) |   |   |   | ✓<sup>[[5]](#fnote5)</sup> | (✓)<sup>[[6]](#fnote6)</sup>  |   |   | [jerodg](https://github.com/jerodg)<br>Wi-Fi scanning on Windows and Linux without ScanSnap Home, upload through the API: [Lectoscan](https://github.com/Ariazonaa/lectoscan) |
+| PFU Limited (Ricoh) / Fujitsu | [ScanSnap iX1600](https://www.pfu-us.ricoh.com/scanners/scansnap/iX1600) |   |   |   | ✓<sup>[[5]](#fnote5)</sup> | (✓)<sup>[[6]](#fnote6)</sup>  |   |   | [jerodg](https://github.com/jerodg)<br>Wi-Fi scanning on Windows, Linux and macOS without ScanSnap Home, upload through the API: [Lectoscan](https://github.com/Ariazonaa/lectoscan) |
 
 [<a name="fnote1">1</a>]: _Scanners with API Integration allow to push scanned documents directly to Paperless API, sometimes referred to as Webhook or Document POST, see [API Scanning Setup](https://github.com/paperless-ngx/paperless-ngx/wiki/Scanner-&-Software-Recommendations#api-scanning-setup)._
 
