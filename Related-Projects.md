@@ -57,7 +57,7 @@ _List in alphabetical order_
 ### Desktop
 _List in alphabetical order_
  - [Lectoscan](https://github.com/Ariazonaa/lectoscan): <kbd>Rust</kbd> by [Ariazonaa](https://github.com/Ariazonaa)<br>
-   Scans with a ScanSnap iX1600 over Wi-Fi without ScanSnap Home, on Windows, Linux or headless on a Raspberry Pi. Crops, straightens and OCRs the pages, then uploads them through the API with correspondent, document type and tags per profile.
+   Scans with ScanSnap scanners over Wi-Fi without ScanSnap Home (iX1600 and iX1300 tested), on Windows, Linux and macOS, or headless with a Docker image on a Raspberry Pi or NAS. Crops, straightens and OCRs the pages, then uploads them through the API with correspondent, document type, tags and the letter's date. [Setup](https://lectoscan.com/scansnap-paperless-ngx.html)
  - [PaperlessUploader](https://github.com/Walfrosch92/PaperlessUploader_by_Walfrosch92): <kbd>Python</kbd> by [Walfrosch92](https://github.com/Walfrosch92)<br>
    Upload documents to your self-hosted Paperless-ngx via right-click (Windows) or by dropping files onto the Dock (macOS).
   - [Paperless Desk](https://github.com/Walfrosch92/Paperless-Desk): <kbd>Dart</kbd> <kbd>Flutter</kbd> by
