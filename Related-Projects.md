@@ -164,7 +164,7 @@ _List in alphabetical order_
    Browser-based ASN label and separator sheet generator for Paperless-ngx.
 
  - [Seekloft](https://github.com/aortmannm/seekloft): <kbd>Python</kbd> <kbd>TypeScript</kbd> by [aortmannm](https://github.com/aortmannm)<br>
-   Search Paperless-ngx documents together with Nextcloud files, mail, Mealie recipes and Home Assistant entities. Combines keyword search with a local multilingual model, only reads from Paperless-ngx, and links each result to the document. Runs in Docker.
+   Search Paperless-ngx documents together with Nextcloud files, mail, Mealie recipes and Home Assistant entities. Combines keyword search with a local multilingual model, only reads from Paperless-ngx, and links each result to the document. Runs in Docker. Code and this description were written by AI (Claude).
  - [Tagvico](https://github.com/arturict/tagvico-ai): <kbd>TypeScript/NodeJS</kbd> by [Artur](https://github.com/arturict)<br>
    Self-hosted automation and companion for Paperless-ngx that classifies document metadata, supports archive search and chat, tracks document actions, and proposes controlled tag cleanup. Works with local Ollama and configured hosted or subscription-backed model providers.
 
